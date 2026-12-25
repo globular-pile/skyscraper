@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T17:59:22.025769",
+  "lastUpdated": "2026-12-25T17:43:34.228446",
   "movies": [
     {
       "date": "Sat, Dec 5",
@@ -242,574 +242,6 @@
       ]
     },
     {
-      "date": "Tue, Dec 22",
-      "title": "A Separation (2021)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/a-separation/",
-      "showtimes": [
-        {
-          "time": "3:45 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31772"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 22",
-      "title": "Accident (1967)",
-      "theater": "Film Forum",
-      "letterboxdURL": "https://letterboxd.com/film/accident-1967/",
-      "showtimes": [
-        {
-          "time": "12:30 PM",
-          "link": "https://filmforum.org/film/accident-2026"
-        },
-        {
-          "time": "2:45 PM",
-          "link": "https://filmforum.org/film/accident-2026"
-        },
-        {
-          "time": "5:10 PM",
-          "link": "https://filmforum.org/film/accident-2026"
-        },
-        {
-          "time": "7:30 PM",
-          "link": "https://filmforum.org/film/accident-2026"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 22",
-      "title": "Amadeus (4K Restoration) (1984)",
-      "theater": "Roxy",
-      "letterboxdURL": "https://letterboxd.com/film/amadeus/",
-      "showtimes": [
-        {
-          "time": "6:00 PM",
-          "link": "https://ticketing.uswest.veezi.com/purchase/8043?siteToken=tt17e5ajy3v48kh5b2kremvnz4"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 22",
-      "title": "CLARISSA in 35MM (1995)",
-      "theater": "Angelika",
-      "letterboxdURL": "https://letterboxd.com/search/CLARISSA%20in%2035MM+1995/",
-      "showtimes": [
-        {
-          "time": "1:20 PM",
-          "link": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa-in-35mm"
-        },
-        {
-          "time": "4:10 PM",
-          "link": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa-in-35mm"
-        },
-        {
-          "time": "7:00 PM",
-          "link": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa-in-35mm"
-        },
-        {
-          "time": "9:55 PM",
-          "link": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa-in-35mm"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 22",
-      "title": "Fatherland (1994)",
-      "theater": "Film Forum",
-      "letterboxdURL": "https://letterboxd.com/film/fatherland-1994/",
-      "showtimes": [
-        {
-          "time": "1:30 PM",
-          "link": "https://filmforum.org/film/fatherland"
-        },
-        {
-          "time": "8:30 PM",
-          "link": "https://filmforum.org/film/fatherland"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 22",
-      "title": "It Follows (2014)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/it-follows/",
-      "showtimes": [
-        {
-          "time": "10:30 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31776"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 22",
-      "title": "L\u2019innocente (1976)",
-      "theater": "Film Forum",
-      "letterboxdURL": "https://letterboxd.com/film/linnocente/",
-      "showtimes": [
-        {
-          "time": "5:45 PM",
-          "link": "https://filmforum.org/film/linnocente"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 22",
-      "title": "Minotaur (2006)",
-      "theater": "BAM",
-      "letterboxdURL": "https://letterboxd.com/film/minotaur/",
-      "showtimes": [
-        {
-          "time": "7:20 PM",
-          "link": "https://commerce.bam.org/production/59770"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 22",
-      "title": "Spirited Away - 35MM (2001)",
-      "theater": "Roxy",
-      "letterboxdURL": "https://letterboxd.com/film/spirited-away/",
-      "showtimes": [
-        {
-          "time": "9:00 PM",
-          "link": "https://ticketing.uswest.veezi.com/purchase/8044?siteToken=tt17e5ajy3v48kh5b2kremvnz4"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 22",
-      "title": "Stalker (1979)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/stalker/",
-      "showtimes": [
-        {
-          "time": "9:30 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31777"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 22",
-      "title": "Still Life + Train-Trains #2: A Bypass (1974)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/still-life-1974/",
-      "showtimes": [
-        {
-          "time": "6:15 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31774"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 22",
-      "title": "Taxi Driver (1976)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/taxi-driver-1976/",
-      "showtimes": [
-        {
-          "time": "3:45 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31773"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 23",
-      "title": "Accident (1967)",
-      "theater": "Film Forum",
-      "letterboxdURL": "https://letterboxd.com/film/accident-1967/",
-      "showtimes": [
-        {
-          "time": "12:30 PM",
-          "link": "https://filmforum.org/film/accident-2026"
-        },
-        {
-          "time": "2:45 PM",
-          "link": "https://filmforum.org/film/accident-2026"
-        },
-        {
-          "time": "5:10 PM",
-          "link": "https://filmforum.org/film/accident-2026"
-        },
-        {
-          "time": "7:30 PM",
-          "link": "https://filmforum.org/film/accident-2026"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 23",
-      "title": "CLARISSA in 35MM (1995)",
-      "theater": "Angelika",
-      "letterboxdURL": "https://letterboxd.com/search/CLARISSA%20in%2035MM+1995/",
-      "showtimes": [
-        {
-          "time": "10:30 AM",
-          "link": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa-in-35mm"
-        },
-        {
-          "time": "1:20 PM",
-          "link": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa-in-35mm"
-        },
-        {
-          "time": "4:10 PM",
-          "link": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa-in-35mm"
-        },
-        {
-          "time": "7:00 PM",
-          "link": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa-in-35mm"
-        },
-        {
-          "time": "9:55 PM",
-          "link": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa-in-35mm"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 23",
-      "title": "Cinema Tehran presents: Persepolis - 35MM (2007)",
-      "theater": "Roxy",
-      "letterboxdURL": "https://letterboxd.com/film/persepolis/",
-      "showtimes": [
-        {
-          "time": "7:00 PM",
-          "link": "https://ticketing.uswest.veezi.com/purchase/8029?siteToken=tt17e5ajy3v48kh5b2kremvnz4"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 23",
-      "title": "Death to Smoochy (2002)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/death-to-smoochy/",
-      "showtimes": [
-        {
-          "time": "7:40 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31783"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 23",
-      "title": "Fatherland (1994)",
-      "theater": "Film Forum",
-      "letterboxdURL": "https://letterboxd.com/film/fatherland-1994/",
-      "showtimes": [
-        {
-          "time": "1:30 PM",
-          "link": "https://filmforum.org/film/fatherland"
-        },
-        {
-          "time": "8:30 PM",
-          "link": "https://filmforum.org/film/fatherland"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 23",
-      "title": "Jurassic Park (1993)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/jurassic-park-1993/",
-      "showtimes": [
-        {
-          "time": "10:00 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31785"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 23",
-      "title": "Lost Highway (1997)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/lost-highway/",
-      "showtimes": [
-        {
-          "time": "9:50 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31784"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 23",
-      "title": "L\u2019innocente (1976)",
-      "theater": "Film Forum",
-      "letterboxdURL": "https://letterboxd.com/film/linnocente/",
-      "showtimes": [
-        {
-          "time": "5:45 PM",
-          "link": "https://filmforum.org/film/linnocente"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 23",
-      "title": "Minotaur (2006)",
-      "theater": "BAM",
-      "letterboxdURL": "https://letterboxd.com/film/minotaur/",
-      "showtimes": [
-        {
-          "time": "7:20 PM",
-          "link": "https://commerce.bam.org/production/59770"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 23",
-      "title": "Once Upon A Time In The West (1968)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/once-upon-a-time-in-the-west/",
-      "showtimes": [
-        {
-          "time": "2:30 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31779"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 23",
-      "title": "Panelstory, or How a Housing Development Is Born (1979)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/search/Panelstory%2C%20or%20How%20a%20Housing%20Development%20Is%20Born+1979/",
-      "showtimes": [
-        {
-          "time": "5:40 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31780"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 23",
-      "title": "Scarface [35mm] (1983)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/scarface-1983/",
-      "showtimes": [
-        {
-          "time": "2:30 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31778"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 23",
-      "title": "The Tree of Life - 35MM | Shot By... (2011)",
-      "theater": "Roxy",
-      "letterboxdURL": "https://letterboxd.com/film/the-tree-of-life-2011/",
-      "showtimes": [
-        {
-          "time": "9:00 PM",
-          "link": "https://ticketing.uswest.veezi.com/purchase/8101?siteToken=tt17e5ajy3v48kh5b2kremvnz4"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 24",
-      "title": "Accident (1967)",
-      "theater": "Film Forum",
-      "letterboxdURL": "https://letterboxd.com/film/accident-1967/",
-      "showtimes": [
-        {
-          "time": "12:30 PM",
-          "link": "https://filmforum.org/film/accident-2026"
-        },
-        {
-          "time": "2:45 PM",
-          "link": "https://filmforum.org/film/accident-2026"
-        },
-        {
-          "time": "5:10 PM",
-          "link": "https://filmforum.org/film/accident-2026"
-        },
-        {
-          "time": "7:30 PM",
-          "link": "https://filmforum.org/film/accident-2026"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 24",
-      "title": "Beauty and the Beast (1991)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/beauty-and-the-beast-1991/",
-      "showtimes": [
-        {
-          "time": "11:00 AM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31611"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 24",
-      "title": "Black Narcissus (1947)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/black-narcissus/",
-      "showtimes": [
-        {
-          "time": "5:10 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31619"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 24",
-      "title": "CLARISSA (1995)",
-      "theater": "Angelika",
-      "letterboxdURL": "https://letterboxd.com/film/clarissa-1995/",
-      "showtimes": [
-        {
-          "time": "11:00 AM",
-          "link": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa"
-        },
-        {
-          "time": "1:00 PM",
-          "link": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 24",
-      "title": "Carol [35mm] (2015)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/carol-2015/",
-      "showtimes": [
-        {
-          "time": "7:15 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31617"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 24",
-      "title": "Fatherland (1994)",
-      "theater": "Film Forum",
-      "letterboxdURL": "https://letterboxd.com/film/fatherland-1994/",
-      "showtimes": [
-        {
-          "time": "1:30 PM",
-          "link": "https://filmforum.org/film/fatherland"
-        },
-        {
-          "time": "8:30 PM",
-          "link": "https://filmforum.org/film/fatherland"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 24",
-      "title": "L\u2019innocente (1976)",
-      "theater": "Film Forum",
-      "letterboxdURL": "https://letterboxd.com/film/linnocente/",
-      "showtimes": [
-        {
-          "time": "endstoday!",
-          "link": "https://filmforum.org/film/linnocente"
-        },
-        {
-          "time": "5:45 PM",
-          "link": "https://filmforum.org/film/linnocente"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 24",
-      "title": "Rex: A Dinosaur's Story (1993)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/rex-a-dinosaurs-story/",
-      "showtimes": [
-        {
-          "time": "3:00 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31615"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 24",
-      "title": "Tender Loving Care (1996)",
-      "theater": "BAM",
-      "letterboxdURL": "https://letterboxd.com/film/tender-loving-care-1996/",
-      "showtimes": [
-        {
-          "time": "4:20 PM",
-          "link": "https://commerce.bam.org/production/60397"
-        },
-        {
-          "time": "6:40 PM",
-          "link": "https://commerce.bam.org/production/60397"
-        },
-        {
-          "time": "9:10 PM",
-          "link": "https://commerce.bam.org/production/60397"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 24",
-      "title": "The Debut (1977)",
-      "theater": "BAM",
-      "letterboxdURL": "https://letterboxd.com/film/the-debut-1977/",
-      "showtimes": [
-        {
-          "time": "4:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "7:00 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "9:20 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 24",
-      "title": "The Gold Rush (1925)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/the-gold-rush/",
-      "showtimes": [
-        {
-          "time": "1:00 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31613"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 24",
-      "title": "The Land Before Time (1988)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/the-land-before-time/",
-      "showtimes": [
-        {
-          "time": "11:15 AM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31612"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 24",
-      "title": "The Thin Man (1934)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/the-thin-man/",
-      "showtimes": [
-        {
-          "time": "1:00 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31614"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 24",
-      "title": "The Umbrellas of Cherbourg (1964)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/the-umbrellas-of-cherbourg/",
-      "showtimes": [
-        {
-          "time": "5:15 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31616"
-        }
-      ]
-    },
-    {
       "date": "Fri, Dec 25",
       "title": "Accident (1967)",
       "theater": "Film Forum",
@@ -926,30 +358,6 @@
         {
           "time": "9:10 PM",
           "link": "https://commerce.bam.org/production/60397"
-        }
-      ]
-    },
-    {
-      "date": "Fri, Dec 25",
-      "title": "The Debut (1977)",
-      "theater": "BAM",
-      "letterboxdURL": "https://letterboxd.com/film/the-debut-1977/",
-      "showtimes": [
-        {
-          "time": "1:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "4:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "7:00 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "9:20 PM",
-          "link": "https://commerce.bam.org/production/60211"
         }
       ]
     },
@@ -1154,30 +562,6 @@
         {
           "time": "9:30 PM",
           "link": "https://commerce.bam.org/production/60397"
-        }
-      ]
-    },
-    {
-      "date": "Sat, Dec 26",
-      "title": "The Debut (1977)",
-      "theater": "BAM",
-      "letterboxdURL": "https://letterboxd.com/film/the-debut-1977/",
-      "showtimes": [
-        {
-          "time": "1:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "4:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "7:00 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "9:20 PM",
-          "link": "https://commerce.bam.org/production/60211"
         }
       ]
     },
@@ -1483,30 +867,6 @@
     },
     {
       "date": "Sun, Dec 27",
-      "title": "The Debut (1977)",
-      "theater": "BAM",
-      "letterboxdURL": "https://letterboxd.com/film/the-debut-1977/",
-      "showtimes": [
-        {
-          "time": "1:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "4:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "7:00 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "9:20 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        }
-      ]
-    },
-    {
-      "date": "Sun, Dec 27",
       "title": "The Four Horsemen of the Apocalypse (1921)",
       "theater": "MoMI",
       "letterboxdURL": "https://letterboxd.com/film/the-four-horsemen-of-the-apocalypse/",
@@ -1723,30 +1083,6 @@
     },
     {
       "date": "Mon, Dec 28",
-      "title": "The Debut (1977)",
-      "theater": "BAM",
-      "letterboxdURL": "https://letterboxd.com/film/the-debut-1977/",
-      "showtimes": [
-        {
-          "time": "1:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "4:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "7:00 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "9:20 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        }
-      ]
-    },
-    {
-      "date": "Mon, Dec 28",
       "title": "The Doll (1919)",
       "theater": "Film Forum",
       "letterboxdURL": "https://letterboxd.com/film/the-doll/",
@@ -1804,8 +1140,28 @@
           "link": "https://www.angelikafilmcenter.com/villageeast/movies/details/when-harry-met-sally"
         },
         {
+          "time": "8:55 PM",
+          "link": "https://www.angelikafilmcenter.com/villageeast/movies/details/when-harry-met-sally"
+        },
+        {
           "time": "9:25 PM",
           "link": "https://www.angelikafilmcenter.com/villageeast/movies/details/when-harry-met-sally"
+        }
+      ]
+    },
+    {
+      "date": "Tue, Dec 29",
+      "title": "Accident (1967)",
+      "theater": "Film Forum",
+      "letterboxdURL": "https://letterboxd.com/film/accident-1967/",
+      "showtimes": [
+        {
+          "time": "3:10 PM",
+          "link": "https://filmforum.org/film/accident-2026"
+        },
+        {
+          "time": "8:00 PM",
+          "link": "https://filmforum.org/film/accident-2026"
         }
       ]
     },
@@ -1842,6 +1198,26 @@
         {
           "time": "12:15 PM",
           "link": "https://movingimage.org/event/e-t-the-extra-terrestrial-2026/2026-12-29/"
+        }
+      ]
+    },
+    {
+      "date": "Tue, Dec 29",
+      "title": "Fatherland (1994)",
+      "theater": "Film Forum",
+      "letterboxdURL": "https://letterboxd.com/film/fatherland-1994/",
+      "showtimes": [
+        {
+          "time": "12:40 PM",
+          "link": "https://filmforum.org/film/fatherland"
+        },
+        {
+          "time": "4:50 PM",
+          "link": "https://filmforum.org/film/fatherland"
+        },
+        {
+          "time": "6:45 PM",
+          "link": "https://filmforum.org/film/fatherland"
         }
       ]
     },
@@ -1943,30 +1319,6 @@
     },
     {
       "date": "Tue, Dec 29",
-      "title": "The Debut (1977)",
-      "theater": "BAM",
-      "letterboxdURL": "https://letterboxd.com/film/the-debut-1977/",
-      "showtimes": [
-        {
-          "time": "1:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "4:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "7:00 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "9:20 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 29",
       "title": "The Godfather Part II (1974)",
       "theater": "Metrograph",
       "letterboxdURL": "https://letterboxd.com/film/the-godfather-part-ii/",
@@ -1998,6 +1350,22 @@
         {
           "time": "7:00 PM",
           "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31705"
+        }
+      ]
+    },
+    {
+      "date": "Wed, Dec 30",
+      "title": "Accident (1967)",
+      "theater": "Film Forum",
+      "letterboxdURL": "https://letterboxd.com/film/accident-1967/",
+      "showtimes": [
+        {
+          "time": "3:10 PM",
+          "link": "https://filmforum.org/film/accident-2026"
+        },
+        {
+          "time": "8:00 PM",
+          "link": "https://filmforum.org/film/accident-2026"
         }
       ]
     },
@@ -2046,6 +1414,26 @@
         {
           "time": "3:40 PM",
           "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31714"
+        }
+      ]
+    },
+    {
+      "date": "Wed, Dec 30",
+      "title": "Fatherland (1994)",
+      "theater": "Film Forum",
+      "letterboxdURL": "https://letterboxd.com/film/fatherland-1994/",
+      "showtimes": [
+        {
+          "time": "12:40 PM",
+          "link": "https://filmforum.org/film/fatherland"
+        },
+        {
+          "time": "4:50 PM",
+          "link": "https://filmforum.org/film/fatherland"
+        },
+        {
+          "time": "6:45 PM",
+          "link": "https://filmforum.org/film/fatherland"
         }
       ]
     },
@@ -2134,26 +1522,18 @@
       ]
     },
     {
-      "date": "Wed, Dec 30",
-      "title": "The Debut (1977)",
-      "theater": "BAM",
-      "letterboxdURL": "https://letterboxd.com/film/the-debut-1977/",
+      "date": "Thu, Dec 31",
+      "title": "Accident (1967)",
+      "theater": "Film Forum",
+      "letterboxdURL": "https://letterboxd.com/film/accident-1967/",
       "showtimes": [
         {
-          "time": "1:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
+          "time": "3:10 PM",
+          "link": "https://filmforum.org/film/accident-2026"
         },
         {
-          "time": "4:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "7:00 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "9:20 PM",
-          "link": "https://commerce.bam.org/production/60211"
+          "time": "8:00 PM",
+          "link": "https://filmforum.org/film/accident-2026"
         }
       ]
     },
@@ -2166,6 +1546,26 @@
         {
           "time": "11:00 AM",
           "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31720"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Dec 31",
+      "title": "Fatherland (1994)",
+      "theater": "Film Forum",
+      "letterboxdURL": "https://letterboxd.com/film/fatherland-1994/",
+      "showtimes": [
+        {
+          "time": "12:40 PM",
+          "link": "https://filmforum.org/film/fatherland"
+        },
+        {
+          "time": "4:50 PM",
+          "link": "https://filmforum.org/film/fatherland"
+        },
+        {
+          "time": "6:45 PM",
+          "link": "https://filmforum.org/film/fatherland"
         }
       ]
     },
@@ -2249,7 +1649,7 @@
       "showtimes": [
         {
           "time": "6:30 PM",
-          "link": "https://my.filmforum.org/events/so-this-is-paris"
+          "link": "https://filmforum.org/film/so-this-is-paris-silent-lubitsch"
         }
       ]
     },
@@ -2270,26 +1670,6 @@
         {
           "time": "6:40 PM",
           "link": "https://commerce.bam.org/production/60397"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 31",
-      "title": "The Debut (1977)",
-      "theater": "BAM",
-      "letterboxdURL": "https://letterboxd.com/film/the-debut-1977/",
-      "showtimes": [
-        {
-          "time": "1:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "4:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "7:00 PM",
-          "link": "https://commerce.bam.org/production/60211"
         }
       ]
     },
@@ -2458,30 +1838,6 @@
         {
           "time": "9:10 PM",
           "link": "https://commerce.bam.org/production/60397"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Jan 1",
-      "title": "The Debut (1977)",
-      "theater": "BAM",
-      "letterboxdURL": "https://letterboxd.com/film/the-debut-1977/",
-      "showtimes": [
-        {
-          "time": "1:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "4:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "7:00 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "9:20 PM",
-          "link": "https://commerce.bam.org/production/60211"
         }
       ]
     },
@@ -2714,30 +2070,6 @@
       ]
     },
     {
-      "date": "Fri, Jan 2",
-      "title": "The Debut (1977)",
-      "theater": "BAM",
-      "letterboxdURL": "https://letterboxd.com/film/the-debut-1977/",
-      "showtimes": [
-        {
-          "time": "1:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "4:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "7:00 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "9:20 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        }
-      ]
-    },
-    {
       "date": "Sat, Jan 2",
       "title": "The Godfather Part II (1974)",
       "theater": "Metrograph",
@@ -2942,30 +2274,6 @@
       ]
     },
     {
-      "date": "Sat, Jan 3",
-      "title": "The Debut (1977)",
-      "theater": "BAM",
-      "letterboxdURL": "https://letterboxd.com/film/the-debut-1977/",
-      "showtimes": [
-        {
-          "time": "1:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "4:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "7:00 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "9:20 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        }
-      ]
-    },
-    {
       "date": "Sun, Jan 3",
       "title": "The General (1926)",
       "theater": "Film Forum",
@@ -3063,26 +2371,6 @@
     },
     {
       "date": "Sun, Jan 4",
-      "title": "The Debut (1977)",
-      "theater": "BAM",
-      "letterboxdURL": "https://letterboxd.com/film/the-debut-1977/",
-      "showtimes": [
-        {
-          "time": "4:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "7:00 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "9:20 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        }
-      ]
-    },
-    {
-      "date": "Sun, Jan 4",
       "title": "The Magnificent Ambersons - 35MM (1942)",
       "theater": "Roxy",
       "letterboxdURL": "https://letterboxd.com/film/the-magnificent-ambersons/",
@@ -3126,26 +2414,6 @@
       ]
     },
     {
-      "date": "Mon, Jan 5",
-      "title": "The Debut (1977)",
-      "theater": "BAM",
-      "letterboxdURL": "https://letterboxd.com/film/the-debut-1977/",
-      "showtimes": [
-        {
-          "time": "4:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "7:00 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "9:20 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        }
-      ]
-    },
-    {
       "date": "Tue, Jan 6",
       "title": "Shutter Island (2010)",
       "theater": "Nitehawk PP",
@@ -3174,26 +2442,6 @@
         {
           "time": "9:30 PM",
           "link": "https://commerce.bam.org/production/60397"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Jan 6",
-      "title": "The Debut (1977)",
-      "theater": "BAM",
-      "letterboxdURL": "https://letterboxd.com/film/the-debut-1977/",
-      "showtimes": [
-        {
-          "time": "4:30 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "7:00 PM",
-          "link": "https://commerce.bam.org/production/60211"
-        },
-        {
-          "time": "9:20 PM",
-          "link": "https://commerce.bam.org/production/60211"
         }
       ]
     },
@@ -3900,7 +3148,7 @@
       "letterboxdURL": "https://letterboxd.com/film/mystic-river/",
       "showtimes": [
         {
-          "time": "7:00 PM",
+          "time": "7:30 PM",
           "link": "https://ticketing.uswest.veezi.com/purchase/8108?siteToken=tt17e5ajy3v48kh5b2kremvnz4"
         }
       ]
@@ -4495,6 +3743,22 @@
     },
     {
       "date": "Mon, Jan 18",
+      "title": "ON THE WATERFRONT (1954)",
+      "theater": "Village East",
+      "letterboxdURL": "https://letterboxd.com/film/on-the-waterfront/",
+      "showtimes": [
+        {
+          "time": "4:20 PM",
+          "link": "https://www.angelikafilmcenter.com/villageeast/movies/details/on-the-waterfront"
+        },
+        {
+          "time": "7:00 PM",
+          "link": "https://www.angelikafilmcenter.com/villageeast/movies/details/on-the-waterfront"
+        }
+      ]
+    },
+    {
+      "date": "Mon, Jan 18",
       "title": "Ran (1985)",
       "theater": "Metrograph",
       "letterboxdURL": "https://letterboxd.com/film/ran-1985/",
@@ -4710,6 +3974,18 @@
       ]
     },
     {
+      "date": "Fri, Jan 23",
+      "title": "Carrie (1976)",
+      "theater": "Nitehawk PP",
+      "letterboxdURL": "https://letterboxd.com/film/carrie-1976/",
+      "showtimes": [
+        {
+          "time": "12:00 PM",
+          "link": "https://nitehawkcinema.com/prospectpark/purchase/25421093/"
+        }
+      ]
+    },
+    {
       "date": "Mon, Jan 26",
       "title": "Psycho II (1983)",
       "theater": "Nitehawk WB",
@@ -4890,90 +4166,6 @@
       ]
     },
     {
-      "date": "Tue Dec 22",
-      "title": "It's a Wonderful Life (1946)",
-      "theater": "IFC",
-      "letterboxdURL": "https://letterboxd.com/film/its-a-wonderful-life/",
-      "showtimes": [
-        {
-          "time": "10:30 AM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593889~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "time": "1:20 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=589488~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "time": "4:10 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=589493~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "time": "7:00 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=589498~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "time": "9:45 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=589503~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        }
-      ]
-    },
-    {
-      "date": "Wed Dec 23",
-      "title": "It's a Wonderful Life (1946)",
-      "theater": "IFC",
-      "letterboxdURL": "https://letterboxd.com/film/its-a-wonderful-life/",
-      "showtimes": [
-        {
-          "time": "10:30 AM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593908~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "time": "1:20 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=589489~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "time": "4:10 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=589494~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "time": "7:00 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=589499~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "time": "9:45 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=589504~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        }
-      ]
-    },
-    {
-      "date": "Thu Dec 24",
-      "title": "It's a Wonderful Life (1946)",
-      "theater": "IFC",
-      "letterboxdURL": "https://letterboxd.com/film/its-a-wonderful-life/",
-      "showtimes": [
-        {
-          "time": "10:30 AM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593927~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "time": "1:20 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=589490~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "time": "4:10 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=589495~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "time": "7:00 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=589500~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "time": "9:45 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=589505~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        }
-      ]
-    },
-    {
       "date": "Fri Dec 25",
       "title": "It's a Wonderful Life (1946)",
       "theater": "IFC",
@@ -5010,66 +4202,6 @@
         {
           "time": "11:50 PM",
           "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=594989~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        }
-      ]
-    },
-    {
-      "date": "Tue Dec 22",
-      "title": "The Devils (1971)",
-      "theater": "IFC",
-      "letterboxdURL": "https://letterboxd.com/film/the-devils/",
-      "showtimes": [
-        {
-          "time": "2:10 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593895~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "time": "7:10 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593901~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "time": "9:50 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593904~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        }
-      ]
-    },
-    {
-      "date": "Wed Dec 23",
-      "title": "The Devils (1971)",
-      "theater": "IFC",
-      "letterboxdURL": "https://letterboxd.com/film/the-devils/",
-      "showtimes": [
-        {
-          "time": "2:10 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593914~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "time": "7:10 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593920~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "time": "9:50 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593923~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        }
-      ]
-    },
-    {
-      "date": "Thu Dec 24",
-      "title": "The Devils (1971)",
-      "theater": "IFC",
-      "letterboxdURL": "https://letterboxd.com/film/the-devils/",
-      "showtimes": [
-        {
-          "time": "2:10 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593933~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "time": "7:10 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593939~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "time": "9:35 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593942~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         }
       ]
     },
@@ -5146,38 +4278,46 @@
       ]
     },
     {
-      "date": "Tue Dec 22",
-      "title": "The Muppet Christmas Carol (1992)",
+      "date": "Tue Dec 29",
+      "title": "The Devils (1971)",
       "theater": "IFC",
-      "letterboxdURL": "https://letterboxd.com/film/the-muppet-christmas-carol-1992/",
+      "letterboxdURL": "https://letterboxd.com/film/the-devils/",
       "showtimes": [
         {
-          "time": "10:35 AM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593891~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "time": "2:10 PM",
+          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595056~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "time": "7:10 PM",
+          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595066~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "time": "9:45 PM",
+          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595070~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         }
       ]
     },
     {
-      "date": "Wed Dec 23",
-      "title": "The Muppet Christmas Carol (1992)",
+      "date": "Wed Dec 30",
+      "title": "The Devils (1971)",
       "theater": "IFC",
-      "letterboxdURL": "https://letterboxd.com/film/the-muppet-christmas-carol-1992/",
+      "letterboxdURL": "https://letterboxd.com/film/the-devils/",
       "showtimes": [
         {
-          "time": "10:35 AM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593910~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "time": "9:45 PM",
+          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595093~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         }
       ]
     },
     {
-      "date": "Thu Dec 24",
-      "title": "The Muppet Christmas Carol (1992)",
+      "date": "Thu Dec 31",
+      "title": "The Devils (1971)",
       "theater": "IFC",
-      "letterboxdURL": "https://letterboxd.com/film/the-muppet-christmas-carol-1992/",
+      "letterboxdURL": "https://letterboxd.com/film/the-devils/",
       "showtimes": [
         {
-          "time": "10:35 AM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593929~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "time": "9:15 PM",
+          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595111~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         }
       ]
     },
