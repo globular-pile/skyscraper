@@ -1,806 +1,6 @@
 {
-  "lastUpdated": "2026-12-29T18:46:03.072427",
+  "lastUpdated": "2027-01-01T18:52:13.867887",
   "movies": [
-    {
-      "date": "Sat, Dec 5",
-      "title": "Paradox On 72Nd Street (1982)",
-      "theater": "Anthology",
-      "letterboxdURL": "https://letterboxd.com/film/paradox-on-72nd-street/",
-      "showtimes": [
-        {
-          "time": "5:15 PM",
-          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62366"
-        }
-      ]
-    },
-    {
-      "date": "Sat, Dec 5",
-      "title": "The Social Life Of Small Urban Spaces (1980)",
-      "theater": "Anthology",
-      "letterboxdURL": "https://letterboxd.com/film/the-social-life-of-small-urban-spaces/",
-      "showtimes": [
-        {
-          "time": "7:00 PM",
-          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62369"
-        }
-      ]
-    },
-    {
-      "date": "Sat, Dec 5",
-      "title": "What Is The City But The People? (1969)",
-      "theater": "Anthology",
-      "letterboxdURL": "https://letterboxd.com/film/what-is-the-city-but-the-people/",
-      "showtimes": [
-        {
-          "time": "8:45 PM",
-          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62372"
-        }
-      ]
-    },
-    {
-      "date": "Sun, Dec 6",
-      "title": "Third Avenue: Only The Strong Survive (1980)",
-      "theater": "Anthology",
-      "letterboxdURL": "https://letterboxd.com/film/third-avenue-only-the-strong-survive/",
-      "showtimes": [
-        {
-          "time": "5:00 PM",
-          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62375"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 10",
-      "title": "\u00c0 Tout Prendre (1963)",
-      "theater": "Anthology",
-      "letterboxdURL": "https://letterboxd.com/film/a-tout-prendre/",
-      "showtimes": [
-        {
-          "time": "8:30 PM",
-          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62338"
-        }
-      ]
-    },
-    {
-      "date": "Fri, Dec 11",
-      "title": "Third Avenue: Only The Strong Survive (1980)",
-      "theater": "Anthology",
-      "letterboxdURL": "https://letterboxd.com/film/third-avenue-only-the-strong-survive/",
-      "showtimes": [
-        {
-          "time": "6:45 PM",
-          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62376"
-        }
-      ]
-    },
-    {
-      "date": "Sat, Dec 12",
-      "title": "Paradox On 72Nd Street (1982)",
-      "theater": "Anthology",
-      "letterboxdURL": "https://letterboxd.com/film/paradox-on-72nd-street/",
-      "showtimes": [
-        {
-          "time": "9:00 PM",
-          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62367"
-        }
-      ]
-    },
-    {
-      "date": "Sat, Dec 12",
-      "title": "The Social Life Of Small Urban Spaces (1980)",
-      "theater": "Anthology",
-      "letterboxdURL": "https://letterboxd.com/film/the-social-life-of-small-urban-spaces/",
-      "showtimes": [
-        {
-          "time": "5:00 PM",
-          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62370"
-        }
-      ]
-    },
-    {
-      "date": "Sat, Dec 12",
-      "title": "The Sword In The Stone (1963)",
-      "theater": "Anthology",
-      "letterboxdURL": "https://letterboxd.com/film/the-sword-in-the-stone/",
-      "showtimes": [
-        {
-          "time": "6:30 PM",
-          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62345"
-        }
-      ]
-    },
-    {
-      "date": "Sat, Dec 12",
-      "title": "What Is The City But The People? (1969)",
-      "theater": "Anthology",
-      "letterboxdURL": "https://letterboxd.com/film/what-is-the-city-but-the-people/",
-      "showtimes": [
-        {
-          "time": "7:00 PM",
-          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62373"
-        }
-      ]
-    },
-    {
-      "date": "Sat, Dec 12",
-      "title": "Wizards (1977)",
-      "theater": "Anthology",
-      "letterboxdURL": "https://letterboxd.com/film/wizards/",
-      "showtimes": [
-        {
-          "time": "8:45 PM",
-          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62349"
-        }
-      ]
-    },
-    {
-      "date": "Sun, Dec 13",
-      "title": "The Magician (1958)",
-      "theater": "Anthology",
-      "letterboxdURL": "https://letterboxd.com/film/the-magician-1958/",
-      "showtimes": [
-        {
-          "time": "6:00 PM",
-          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62352"
-        }
-      ]
-    },
-    {
-      "date": "Sun, Dec 13",
-      "title": "The Tempest (2010)",
-      "theater": "Anthology",
-      "letterboxdURL": "https://letterboxd.com/film/the-tempest-2010/",
-      "showtimes": [
-        {
-          "time": "8:30 PM",
-          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62355"
-        }
-      ]
-    },
-    {
-      "date": "Mon, Dec 14",
-      "title": "The Magician (1958)",
-      "theater": "Anthology",
-      "letterboxdURL": "https://letterboxd.com/film/the-magician-1958/",
-      "showtimes": [
-        {
-          "time": "8:45 PM",
-          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62353"
-        }
-      ]
-    },
-    {
-      "date": "Mon, Dec 14",
-      "title": "The Sword In The Stone (1963)",
-      "theater": "Anthology",
-      "letterboxdURL": "https://letterboxd.com/film/the-sword-in-the-stone/",
-      "showtimes": [
-        {
-          "time": "6:30 PM",
-          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62346"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 15",
-      "title": "The Tempest (2010)",
-      "theater": "Anthology",
-      "letterboxdURL": "https://letterboxd.com/film/the-tempest-2010/",
-      "showtimes": [
-        {
-          "time": "6:30 PM",
-          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62356"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 15",
-      "title": "Wizards (1977)",
-      "theater": "Anthology",
-      "letterboxdURL": "https://letterboxd.com/film/wizards/",
-      "showtimes": [
-        {
-          "time": "9:00 PM",
-          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62350"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 16",
-      "title": "The Sword In The Stone (1963)",
-      "theater": "Anthology",
-      "letterboxdURL": "https://letterboxd.com/film/the-sword-in-the-stone/",
-      "showtimes": [
-        {
-          "time": "9:00 PM",
-          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62347"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 16",
-      "title": "The Tempest (2010)",
-      "theater": "Anthology",
-      "letterboxdURL": "https://letterboxd.com/film/the-tempest-2010/",
-      "showtimes": [
-        {
-          "time": "6:30 PM",
-          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62357"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 17",
-      "title": "The Valley / Al-Wadi (1954)",
-      "theater": "Anthology",
-      "letterboxdURL": "https://letterboxd.com/film/the-valley/",
-      "showtimes": [
-        {
-          "time": "7:00 PM",
-          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=12&year=2026#showing-62444"
-        }
-      ]
-    },
-    {
-      "date": "Mon, Dec 27",
-      "title": "Ball Of Fire (1941)",
-      "theater": "Film Forum",
-      "letterboxdURL": "https://letterboxd.com/film/ball-of-fire/",
-      "showtimes": [
-        {
-          "time": "11:00 PM",
-          "link": "https://filmforum.org/film/ball-of-fire-ffjr-2026"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 28",
-      "title": "The Doll (1919)",
-      "theater": "Film Forum",
-      "letterboxdURL": "https://letterboxd.com/film/the-doll/",
-      "showtimes": [
-        {
-          "time": "6:30 PM",
-          "link": "https://filmforum.org/film/the-doll-silent-lubitsch"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 29",
-      "title": "Accident (1967)",
-      "theater": "Film Forum",
-      "letterboxdURL": "https://letterboxd.com/film/accident-1967/",
-      "showtimes": [
-        {
-          "time": "3:10 PM",
-          "link": "https://filmforum.org/film/accident-2026"
-        },
-        {
-          "time": "8:00 PM",
-          "link": "https://filmforum.org/film/accident-2026"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 29",
-      "title": "Alice in Wonderland (1949)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/alice-in-wonderland-1949/",
-      "showtimes": [
-        {
-          "time": "4:30 PM",
-          "link": "https://www.moma.org/calendar/events/12031"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 29",
-      "title": "Amours de minuit (The Lovers of Midnight) (1931)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/the-lovers-of-midnight-1931/",
-      "showtimes": [
-        {
-          "time": "4:00 PM",
-          "link": "https://www.moma.org/calendar/events/11911"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 29",
-      "title": "Die Hard With A Vengeance (1995)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/die-hard-with-a-vengeance/",
-      "showtimes": [
-        {
-          "time": "9:40 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31704"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 29",
-      "title": "Forbidden Planet (1956)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/forbidden-planet/",
-      "showtimes": [
-        {
-          "time": "2:20 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31707"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 29",
-      "title": "Ikiru (1952)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/ikiru/",
-      "showtimes": [
-        {
-          "time": "6:50 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31702"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 29",
-      "title": "Risky Business (1983)",
-      "theater": "MoMI",
-      "letterboxdURL": "https://letterboxd.com/film/risky-business/",
-      "showtimes": [
-        {
-          "time": "8:15 PM",
-          "link": "https://movingimage.org/event/risky-business-2026/"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 29",
-      "title": "Saraband (2003)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/saraband/",
-      "showtimes": [
-        {
-          "time": "4:30 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31706"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 29",
-      "title": "Snowpiercer [35mm] (2013)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/snowpiercer/",
-      "showtimes": [
-        {
-          "time": "9:45 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31703"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 29",
-      "title": "Stand by Me (1986)",
-      "theater": "MoMI",
-      "letterboxdURL": "https://letterboxd.com/film/stand-by-me/",
-      "showtimes": [
-        {
-          "time": "6:30 PM",
-          "link": "https://movingimage.org/event/stand-by-me/"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 29",
-      "title": "Tender Loving Care (1996)",
-      "theater": "BAM",
-      "letterboxdURL": "https://letterboxd.com/film/tender-loving-care-1996/",
-      "showtimes": [
-        {
-          "time": "1:10 PM",
-          "link": "https://commerce.bam.org/production/60397"
-        },
-        {
-          "time": "4:00 PM",
-          "link": "https://commerce.bam.org/production/60397"
-        },
-        {
-          "time": "6:40 PM",
-          "link": "https://commerce.bam.org/production/60397"
-        },
-        {
-          "time": "9:10 PM",
-          "link": "https://commerce.bam.org/production/60397"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Dec 29",
-      "title": "Voyage sans espoir (Voyage WithoutHope) (1943)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/voyage-sans-espoir/",
-      "showtimes": [
-        {
-          "time": "6:30 PM",
-          "link": "https://www.moma.org/calendar/events/11912"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 30",
-      "title": "Accident (1967)",
-      "theater": "Film Forum",
-      "letterboxdURL": "https://letterboxd.com/film/accident-1967/",
-      "showtimes": [
-        {
-          "time": "3:10 PM",
-          "link": "https://filmforum.org/film/accident-2026"
-        },
-        {
-          "time": "8:00 PM",
-          "link": "https://filmforum.org/film/accident-2026"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 30",
-      "title": "Boogie Nights (1997)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/boogie-nights-1997/",
-      "showtimes": [
-        {
-          "time": "9:15 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31718"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 30",
-      "title": "Carol [DCP] (2015)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/carol-2015/",
-      "showtimes": [
-        {
-          "time": "6:50 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31715"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 30",
-      "title": "Corpse Bride (2005)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/corpse-bride/",
-      "showtimes": [
-        {
-          "time": "4:00 PM",
-          "link": "https://www.moma.org/calendar/events/12040"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 30",
-      "title": "Die Hard [35mm] (1988)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/die-hard/",
-      "showtimes": [
-        {
-          "time": "1:00 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31713"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 30",
-      "title": "E.T. the Extra-Terrestrial (1982)",
-      "theater": "MoMI",
-      "letterboxdURL": "https://letterboxd.com/film/et-the-extra-terrestrial/",
-      "showtimes": [
-        {
-          "time": "12:00 PM",
-          "link": "https://movingimage.org/event/e-t-the-extra-terrestrial-2026/2026-12-30/"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 30",
-      "title": "Il Posto (1961)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/il-posto/",
-      "showtimes": [
-        {
-          "time": "11:00 AM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31709"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 30",
-      "title": "La D\u00e9nonciation (The Immoral Moment) (1962)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/la-denonciation/",
-      "showtimes": [
-        {
-          "time": "4:30 PM",
-          "link": "https://www.moma.org/calendar/events/11920"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 30",
-      "title": "My Neighbor Totoro (1988)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/my-neighbor-totoro/",
-      "showtimes": [
-        {
-          "time": "11:00 AM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31710"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 30",
-      "title": "No Home Movie (2015)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/no-home-movie/",
-      "showtimes": [
-        {
-          "time": "1:15 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31711"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 30",
-      "title": "Parasite (2019)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/parasite-2019/",
-      "showtimes": [
-        {
-          "time": "4:00 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31717"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 30",
-      "title": "Raggedy Ann & Andy: A Musical Adventure (1977)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/raggedy-ann-andy-a-musical-adventure/",
-      "showtimes": [
-        {
-          "time": "1:00 PM",
-          "link": "https://www.moma.org/calendar/events/12032"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 30",
-      "title": "Soleil \u00e9teint (1958)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/soleil-eteint/",
-      "showtimes": [
-        {
-          "time": "7:30 PM",
-          "link": "https://www.moma.org/calendar/events/11919"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Dec 30",
-      "title": "Tender Loving Care (1996)",
-      "theater": "BAM",
-      "letterboxdURL": "https://letterboxd.com/film/tender-loving-care-1996/",
-      "showtimes": [
-        {
-          "time": "1:10 PM",
-          "link": "https://commerce.bam.org/production/60397"
-        },
-        {
-          "time": "4:00 PM",
-          "link": "https://commerce.bam.org/production/60397"
-        },
-        {
-          "time": "6:40 PM",
-          "link": "https://commerce.bam.org/production/60397"
-        },
-        {
-          "time": "9:10 PM",
-          "link": "https://commerce.bam.org/production/60397"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 31",
-      "title": "Accident (1967)",
-      "theater": "Film Forum",
-      "letterboxdURL": "https://letterboxd.com/film/accident-1967/",
-      "showtimes": [
-        {
-          "time": "3:10 PM",
-          "link": "https://filmforum.org/film/accident-2026"
-        },
-        {
-          "time": "8:00 PM",
-          "link": "https://filmforum.org/film/accident-2026"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 31",
-      "title": "E.T. the Extra-Terrestrial (1982)",
-      "theater": "MoMI",
-      "letterboxdURL": "https://letterboxd.com/film/et-the-extra-terrestrial/",
-      "showtimes": [
-        {
-          "time": "12:00 PM",
-          "link": "https://movingimage.org/event/e-t-the-extra-terrestrial-2026/2026-12-31/"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 31",
-      "title": "Fantasia (1940)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/fantasia/",
-      "showtimes": [
-        {
-          "time": "11:00 AM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31720"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 31",
-      "title": "From Russia with Love (1963)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/from-russia-with-love/",
-      "showtimes": [
-        {
-          "time": "4:30 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31724"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 31",
-      "title": "Home Alone 2: Lost in New York (1992)",
-      "theater": "Nitehawk WB",
-      "letterboxdURL": "https://letterboxd.com/film/home-alone-2-lost-in-new-york/",
-      "showtimes": [
-        {
-          "time": "12:00 PM",
-          "link": "https://nitehawkcinema.com/williamsburg/purchase/24877239/"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 31",
-      "title": "Millennium Mambo (2001)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/millennium-mambo/",
-      "showtimes": [
-        {
-          "time": "9:40 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31729"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 31",
-      "title": "Parasite (2019)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/parasite-2019/",
-      "showtimes": [
-        {
-          "time": "1:45 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31722"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 31",
-      "title": "Phantom Thread [35mm] (2017)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/phantom-thread/",
-      "showtimes": [
-        {
-          "time": "9:30 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31728"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 31",
-      "title": "Snowpiercer [35mm] (2013)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/snowpiercer/",
-      "showtimes": [
-        {
-          "time": "6:50 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31726"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 31",
-      "title": "So This Is Paris (1926)",
-      "theater": "Film Forum",
-      "letterboxdURL": "https://letterboxd.com/film/so-this-is-paris/",
-      "showtimes": [
-        {
-          "time": "6:30 PM",
-          "link": "https://filmforum.org/film/so-this-is-paris-silent-lubitsch"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 31",
-      "title": "Tender Loving Care (1996)",
-      "theater": "BAM",
-      "letterboxdURL": "https://letterboxd.com/film/tender-loving-care-1996/",
-      "showtimes": [
-        {
-          "time": "1:10 PM",
-          "link": "https://commerce.bam.org/production/60397"
-        },
-        {
-          "time": "4:00 PM",
-          "link": "https://commerce.bam.org/production/60397"
-        },
-        {
-          "time": "6:40 PM",
-          "link": "https://commerce.bam.org/production/60397"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 31",
-      "title": "The Gold Rush (1925)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/the-gold-rush/",
-      "showtimes": [
-        {
-          "time": "11:30 AM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31721"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 31",
-      "title": "The Sacrifice (1986)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/the-sacrifice-1986/",
-      "showtimes": [
-        {
-          "time": "1:35 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31762"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 31",
-      "title": "The Shining (1980)",
-      "theater": "Nitehawk PP",
-      "letterboxdURL": "https://letterboxd.com/film/the-shining-1980/",
-      "showtimes": [
-        {
-          "time": "12:00 PM",
-          "link": "https://nitehawkcinema.com/prospectpark/purchase/25357254/"
-        }
-      ]
-    },
-    {
-      "date": "Thu, Dec 31",
-      "title": "Under The Skin (2013)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/under-the-skin-2013/",
-      "showtimes": [
-        {
-          "time": "7:10 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31727"
-        }
-      ]
-    },
     {
       "date": "Fri, Jan 1",
       "title": "Accident (1967)",
@@ -822,66 +22,6 @@
         {
           "time": "5:35 PM",
           "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31736"
-        }
-      ]
-    },
-    {
-      "date": "Fri, Jan 1",
-      "title": "Eyes Wide Shut (1999)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/eyes-wide-shut/",
-      "showtimes": [
-        {
-          "time": "10:10 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31739"
-        }
-      ]
-    },
-    {
-      "date": "Fri, Jan 1",
-      "title": "Il Posto (1961)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/il-posto/",
-      "showtimes": [
-        {
-          "time": "11:00 AM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31730"
-        }
-      ]
-    },
-    {
-      "date": "Fri, Jan 1",
-      "title": "Imitation of Life (1959)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/imitation-of-life-1959/",
-      "showtimes": [
-        {
-          "time": "7:30 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31737"
-        }
-      ]
-    },
-    {
-      "date": "Fri, Jan 1",
-      "title": "L\u2019Homme au chapeau rond (The EternalHusband) (1946)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/lhomme-au-chapeau-rond/",
-      "showtimes": [
-        {
-          "time": "4:00 PM",
-          "link": "https://www.moma.org/calendar/events/11924"
-        }
-      ]
-    },
-    {
-      "date": "Fri, Jan 1",
-      "title": "Magnolia (1999)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/magnolia/",
-      "showtimes": [
-        {
-          "time": "6:30 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31738"
         }
       ]
     },
@@ -918,7 +58,7 @@
       ]
     },
     {
-      "date": "Thu, Jan 1",
+      "date": "Fri, Jan 1",
       "title": "Tender Loving Care (1996)",
       "theater": "BAM",
       "letterboxdURL": "https://letterboxd.com/film/tender-loving-care-1996/",
@@ -950,42 +90,6 @@
         {
           "time": "3:50 PM",
           "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31734"
-        }
-      ]
-    },
-    {
-      "date": "Fri, Jan 1",
-      "title": "The Nightmare Before Christmas (1993)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/the-nightmare-before-christmas/",
-      "showtimes": [
-        {
-          "time": "1:00 PM",
-          "link": "https://www.moma.org/calendar/events/12019"
-        }
-      ]
-    },
-    {
-      "date": "Fri, Jan 1",
-      "title": "The Sand Castle (1961)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/the-sand-castle-1961/",
-      "showtimes": [
-        {
-          "time": "4:30 PM",
-          "link": "https://www.moma.org/calendar/events/11967"
-        }
-      ]
-    },
-    {
-      "date": "Fri, Jan 1",
-      "title": "The Tree of Life (2011)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/the-tree-of-life-2011/",
-      "showtimes": [
-        {
-          "time": "1:00 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31732"
         }
       ]
     },
@@ -1034,19 +138,7 @@
       ]
     },
     {
-      "date": "Fri, Jan 1",
-      "title": "\u00c9chappement libre (Backfire) (1964)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/echappement-libre/",
-      "showtimes": [
-        {
-          "time": "1:30 PM",
-          "link": "https://www.moma.org/calendar/events/11943"
-        }
-      ]
-    },
-    {
-      "date": "Fri, Jan 2",
+      "date": "Sat, Jan 2",
       "title": "2001: A Space Odyssey (1968)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/film/2001-a-space-odyssey/",
@@ -1082,7 +174,7 @@
       ]
     },
     {
-      "date": "Fri, Jan 2",
+      "date": "Sat, Jan 2",
       "title": "Belly - 35MM (1998)",
       "theater": "Roxy",
       "letterboxdURL": "https://letterboxd.com/film/belly/",
@@ -1155,30 +247,6 @@
     },
     {
       "date": "Sat, Jan 2",
-      "title": "Don Quichotte (Don Quixote) (1933)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/don-quichotte-1933/",
-      "showtimes": [
-        {
-          "time": "2:00 PM",
-          "link": "https://www.moma.org/calendar/events/11917"
-        }
-      ]
-    },
-    {
-      "date": "Sat, Jan 2",
-      "title": "L\u2019Homme au chapeau rond (The EternalHusband) (1946)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/lhomme-au-chapeau-rond/",
-      "showtimes": [
-        {
-          "time": "4:00 PM",
-          "link": "https://www.moma.org/calendar/events/11924"
-        }
-      ]
-    },
-    {
-      "date": "Sat, Jan 2",
       "title": "Millennium Mambo (2001)",
       "theater": "Metrograph",
       "letterboxdURL": "https://letterboxd.com/film/millennium-mambo/",
@@ -1190,7 +258,7 @@
       ]
     },
     {
-      "date": "Fri, Jan 2",
+      "date": "Sat, Jan 2",
       "title": "My Cousin Vinny (1992)",
       "theater": "Nitehawk WB",
       "letterboxdURL": "https://letterboxd.com/film/my-cousin-vinny/",
@@ -1215,18 +283,6 @@
     },
     {
       "date": "Sat, Jan 2",
-      "title": "Paris un jour d\u2019hiver (Paris, A Winter\u2019s Day) (1965)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/paris-un-jour-dhiver/",
-      "showtimes": [
-        {
-          "time": "6:30 PM",
-          "link": "https://www.moma.org/calendar/events/11926"
-        }
-      ]
-    },
-    {
-      "date": "Sat, Jan 2",
       "title": "Phantom Thread [35mm] (2017)",
       "theater": "Metrograph",
       "letterboxdURL": "https://letterboxd.com/film/phantom-thread/",
@@ -1234,18 +290,6 @@
         {
           "time": "8:10 PM",
           "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31744"
-        }
-      ]
-    },
-    {
-      "date": "Sat, Jan 2",
-      "title": "Princess Mononoke (\u3082\u306e\u306e\u3051\u59eb) (1997)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/princess-mononoke/",
-      "showtimes": [
-        {
-          "time": "6:00 PM",
-          "link": "https://www.moma.org/calendar/events/11968"
         }
       ]
     },
@@ -1270,7 +314,7 @@
       ]
     },
     {
-      "date": "Fri, Jan 2",
+      "date": "Sat, Jan 2",
       "title": "Singin\u2019 in the Rain (1952)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/film/singin-in-the-rain/",
@@ -1282,7 +326,7 @@
       ]
     },
     {
-      "date": "Fri, Jan 2",
+      "date": "Sat, Jan 2",
       "title": "Tender Loving Care (1996)",
       "theater": "BAM",
       "letterboxdURL": "https://letterboxd.com/film/tender-loving-care-1996/",
@@ -1366,7 +410,7 @@
       ]
     },
     {
-      "date": "Fri, Jan 2",
+      "date": "Sat, Jan 2",
       "title": "The Wizard of Oz (1939)",
       "theater": "Nitehawk WB",
       "letterboxdURL": "https://letterboxd.com/film/the-wizard-of-oz-1939/",
@@ -1406,7 +450,7 @@
       ]
     },
     {
-      "date": "Sat, Jan 3",
+      "date": "Sun, Jan 3",
       "title": "2001: A Space Odyssey (1968)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/film/2001-a-space-odyssey/",
@@ -1479,30 +523,6 @@
     },
     {
       "date": "Sun, Jan 3",
-      "title": "Jaguar (1967)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/jaguar-1967/",
-      "showtimes": [
-        {
-          "time": "4:00 PM",
-          "link": "https://www.moma.org/calendar/events/11928"
-        }
-      ]
-    },
-    {
-      "date": "Sun, Jan 3",
-      "title": "Les Veuves de quinze ans (The Fifteen-Year-Old Widows) (1965)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/the-fifteen-year-old-widows/",
-      "showtimes": [
-        {
-          "time": "2:00 PM",
-          "link": "https://www.moma.org/calendar/events/11927"
-        }
-      ]
-    },
-    {
-      "date": "Sun, Jan 3",
       "title": "Moolaad\u00e9 (2003)",
       "theater": "Metrograph",
       "letterboxdURL": "https://letterboxd.com/film/moolaade/",
@@ -1515,18 +535,6 @@
     },
     {
       "date": "Sun, Jan 3",
-      "title": "Mr. Bug Goes to Town (1941)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/mr-bug-goes-to-town/",
-      "showtimes": [
-        {
-          "time": "4:30 PM",
-          "link": "https://www.moma.org/calendar/events/12020"
-        }
-      ]
-    },
-    {
-      "date": "Sat, Jan 3",
       "title": "My Cousin Vinny (1992)",
       "theater": "Nitehawk WB",
       "letterboxdURL": "https://letterboxd.com/film/my-cousin-vinny/",
@@ -1558,7 +566,7 @@
       ]
     },
     {
-      "date": "Sat, Jan 3",
+      "date": "Sun, Jan 3",
       "title": "Singin\u2019 in the Rain (1952)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/film/singin-in-the-rain/",
@@ -1582,7 +590,7 @@
       ]
     },
     {
-      "date": "Sat, Jan 3",
+      "date": "Sun, Jan 3",
       "title": "Tender Loving Care (1996)",
       "theater": "BAM",
       "letterboxdURL": "https://letterboxd.com/film/tender-loving-care-1996/",
@@ -1630,7 +638,7 @@
       ]
     },
     {
-      "date": "Sat, Jan 3",
+      "date": "Sun, Jan 3",
       "title": "The Magnificent Ambersons - 35MM (1942)",
       "theater": "Roxy",
       "letterboxdURL": "https://letterboxd.com/film/the-magnificent-ambersons/",
@@ -1654,7 +662,7 @@
       ]
     },
     {
-      "date": "Sat, Jan 3",
+      "date": "Sun, Jan 3",
       "title": "The Wizard of Oz (1939)",
       "theater": "Nitehawk WB",
       "letterboxdURL": "https://letterboxd.com/film/the-wizard-of-oz-1939/",
@@ -1662,18 +670,6 @@
         {
           "time": "11:00 AM",
           "link": "https://nitehawkcinema.com/williamsburg/purchase/25280755/"
-        }
-      ]
-    },
-    {
-      "date": "Sun, Jan 3",
-      "title": "Thief (1981)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/thief/",
-      "showtimes": [
-        {
-          "time": "9:35 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31759"
         }
       ]
     },
@@ -1743,18 +739,6 @@
     },
     {
       "date": "Mon, Jan 4",
-      "title": "Fric-Frac (1939)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/fric-frac/",
-      "showtimes": [
-        {
-          "time": "6:30 PM",
-          "link": "https://www.moma.org/calendar/events/11929"
-        }
-      ]
-    },
-    {
-      "date": "Mon, Jan 4",
       "title": "Kohlhiesel\u2019s Daughters (1920)",
       "theater": "Film Forum",
       "letterboxdURL": "https://letterboxd.com/film/kohlhiesels-daughters-1920/",
@@ -1786,18 +770,6 @@
         {
           "time": "7:50 PM",
           "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31866"
-        }
-      ]
-    },
-    {
-      "date": "Mon, Jan 4",
-      "title": "Paris un jour d\u2019hiver (Paris, A Winter\u2019s Day) (1965)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/paris-un-jour-dhiver/",
-      "showtimes": [
-        {
-          "time": "4:00 PM",
-          "link": "https://www.moma.org/calendar/events/11926"
         }
       ]
     },
@@ -1846,7 +818,7 @@
       ]
     },
     {
-      "date": "Sun, Jan 4",
+      "date": "Mon, Jan 4",
       "title": "Tender Loving Care (1996)",
       "theater": "BAM",
       "letterboxdURL": "https://letterboxd.com/film/tender-loving-care-1996/",
@@ -1878,7 +850,7 @@
       ]
     },
     {
-      "date": "Sun, Jan 4",
+      "date": "Mon, Jan 4",
       "title": "The Magnificent Ambersons - 35MM (1942)",
       "theater": "Roxy",
       "letterboxdURL": "https://letterboxd.com/film/the-magnificent-ambersons/",
@@ -1923,6 +895,18 @@
     },
     {
       "date": "Tue, Jan 5",
+      "title": "Accident (1967)",
+      "theater": "Film Forum",
+      "letterboxdURL": "https://letterboxd.com/film/accident-1967/",
+      "showtimes": [
+        {
+          "time": "8:00 PM",
+          "link": "https://filmforum.org/film/accident-2026"
+        }
+      ]
+    },
+    {
+      "date": "Tue, Jan 5",
       "title": "Batman Returns (1992)",
       "theater": "Metrograph",
       "letterboxdURL": "https://letterboxd.com/film/batman-returns/",
@@ -1934,7 +918,7 @@
       ]
     },
     {
-      "date": "Mon, Jan 5",
+      "date": "Tue, Jan 5",
       "title": "Belly - 35MM (1998)",
       "theater": "Roxy",
       "letterboxdURL": "https://letterboxd.com/film/belly/",
@@ -1954,30 +938,6 @@
         {
           "time": "6:30 PM",
           "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31875"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Jan 5",
-      "title": "Jaguar (1967)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/jaguar-1967/",
-      "showtimes": [
-        {
-          "time": "4:00 PM",
-          "link": "https://www.moma.org/calendar/events/11928"
-        }
-      ]
-    },
-    {
-      "date": "Tue, Jan 5",
-      "title": "Les Veuves de quinze ans (The Fifteen-Year-Old Widows) (1965)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/the-fifteen-year-old-widows/",
-      "showtimes": [
-        {
-          "time": "6:30 PM",
-          "link": "https://www.moma.org/calendar/events/11927"
         }
       ]
     },
@@ -2007,6 +967,26 @@
     },
     {
       "date": "Tue, Jan 5",
+      "title": "Raise The Red Lantern (1991)",
+      "theater": "Film Forum",
+      "letterboxdURL": "https://letterboxd.com/film/raise-the-red-lantern/",
+      "showtimes": [
+        {
+          "time": "12:30 PM",
+          "link": "https://filmforum.org/film/raise-the-red-lantern"
+        },
+        {
+          "time": "3:10 PM",
+          "link": "https://filmforum.org/film/raise-the-red-lantern"
+        },
+        {
+          "time": "7:50 PM",
+          "link": "https://filmforum.org/film/raise-the-red-lantern"
+        }
+      ]
+    },
+    {
+      "date": "Tue, Jan 5",
       "title": "Taxi Driver (1976)",
       "theater": "Metrograph",
       "letterboxdURL": "https://letterboxd.com/film/taxi-driver-1976/",
@@ -2018,7 +998,7 @@
       ]
     },
     {
-      "date": "Mon, Jan 5",
+      "date": "Tue, Jan 5",
       "title": "Tender Loving Care (1996)",
       "theater": "BAM",
       "letterboxdURL": "https://letterboxd.com/film/tender-loving-care-1996/",
@@ -2062,14 +1042,66 @@
       ]
     },
     {
-      "date": "Wed, Jan 6",
-      "title": "A Bug\u2019s Life (1998)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/a-bugs-life-1998/",
+      "date": "Tue, Jan 5",
+      "title": "Un Flic (1972)",
+      "theater": "Film Forum",
+      "letterboxdURL": "https://letterboxd.com/film/un-flic-1972/",
       "showtimes": [
         {
-          "time": "1:30 PM",
-          "link": "https://www.moma.org/calendar/events/12021"
+          "time": "12:20 PM",
+          "link": "https://filmforum.org/film/un-flic"
+        },
+        {
+          "time": "2:30 PM",
+          "link": "https://filmforum.org/film/un-flic"
+        },
+        {
+          "time": "4:40 PM",
+          "link": "https://filmforum.org/film/un-flic"
+        },
+        {
+          "time": "6:50 PM",
+          "link": "https://filmforum.org/film/un-flic"
+        },
+        {
+          "time": "9:00 PM",
+          "link": "https://filmforum.org/film/un-flic"
+        }
+      ]
+    },
+    {
+      "date": "Wed, Jan 6",
+      "title": "A Tale of Winter (1992)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/a-tale-of-winter/",
+      "showtimes": [
+        {
+          "time": "7:00 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31892"
+        }
+      ]
+    },
+    {
+      "date": "Wed, Jan 6",
+      "title": "Accident (1967)",
+      "theater": "Film Forum",
+      "letterboxdURL": "https://letterboxd.com/film/accident-1967/",
+      "showtimes": [
+        {
+          "time": "8:00 PM",
+          "link": "https://filmforum.org/film/accident-2026"
+        }
+      ]
+    },
+    {
+      "date": "Wed, Jan 6",
+      "title": "Eggshells (1971)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/eggshells/",
+      "showtimes": [
+        {
+          "time": "9:00 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62523"
         }
       ]
     },
@@ -2082,18 +1114,6 @@
         {
           "time": "9:00 PM",
           "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31880"
-        }
-      ]
-    },
-    {
-      "date": "Wed, Jan 6",
-      "title": "Fric-Frac (1939)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/fric-frac/",
-      "showtimes": [
-        {
-          "time": "4:00 PM",
-          "link": "https://www.moma.org/calendar/events/11929"
         }
       ]
     },
@@ -2134,7 +1154,27 @@
       ]
     },
     {
-      "date": "Tue, Jan 6",
+      "date": "Wed, Jan 6",
+      "title": "Raise The Red Lantern (1991)",
+      "theater": "Film Forum",
+      "letterboxdURL": "https://letterboxd.com/film/raise-the-red-lantern/",
+      "showtimes": [
+        {
+          "time": "12:30 PM",
+          "link": "https://filmforum.org/film/raise-the-red-lantern"
+        },
+        {
+          "time": "3:10 PM",
+          "link": "https://filmforum.org/film/raise-the-red-lantern"
+        },
+        {
+          "time": "7:50 PM",
+          "link": "https://filmforum.org/film/raise-the-red-lantern"
+        }
+      ]
+    },
+    {
+      "date": "Wed, Jan 6",
       "title": "Shutter Island (2010)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/film/shutter-island/",
@@ -2146,7 +1186,19 @@
       ]
     },
     {
-      "date": "Tue, Jan 6",
+      "date": "Wed, Jan 6",
+      "title": "Sorcerer (1977)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/sorcerer/",
+      "showtimes": [
+        {
+          "time": "9:30 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31891"
+        }
+      ]
+    },
+    {
+      "date": "Wed, Jan 6",
       "title": "Tender Loving Care (1996)",
       "theater": "BAM",
       "letterboxdURL": "https://letterboxd.com/film/tender-loving-care-1996/",
@@ -2178,7 +1230,7 @@
       ]
     },
     {
-      "date": "Tue, Jan 6",
+      "date": "Wed, Jan 6",
       "title": "The Tenant - 35MM (1976)",
       "theater": "Roxy",
       "letterboxdURL": "https://letterboxd.com/film/the-tenant/",
@@ -2191,30 +1243,102 @@
     },
     {
       "date": "Wed, Jan 6",
-      "title": "\u00c9chappement libre (Backfire) (1964)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/echappement-libre/",
+      "title": "The Texas Chain Saw Massacre (1974)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/the-texas-chain-saw-massacre/",
       "showtimes": [
         {
-          "time": "6:30 PM",
-          "link": "https://www.moma.org/calendar/events/11943"
+          "time": "6:45 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62519"
+        }
+      ]
+    },
+    {
+      "date": "Wed, Jan 6",
+      "title": "Un Flic (1972)",
+      "theater": "Film Forum",
+      "letterboxdURL": "https://letterboxd.com/film/un-flic-1972/",
+      "showtimes": [
+        {
+          "time": "12:20 PM",
+          "link": "https://filmforum.org/film/un-flic"
+        },
+        {
+          "time": "2:30 PM",
+          "link": "https://filmforum.org/film/un-flic"
+        },
+        {
+          "time": "4:40 PM",
+          "link": "https://filmforum.org/film/un-flic"
+        },
+        {
+          "time": "6:50 PM",
+          "link": "https://filmforum.org/film/un-flic"
+        },
+        {
+          "time": "9:00 PM",
+          "link": "https://filmforum.org/film/un-flic"
         }
       ]
     },
     {
       "date": "Thu, Jan 7",
-      "title": "Monsters, Inc (2001)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/monsters-inc/",
+      "title": "Accident (1967)",
+      "theater": "Film Forum",
+      "letterboxdURL": "https://letterboxd.com/film/accident-1967/",
       "showtimes": [
         {
-          "time": "1:30 PM",
-          "link": "https://www.moma.org/calendar/events/12022"
+          "time": "8:00 PM",
+          "link": "https://filmforum.org/film/accident-2026"
         }
       ]
     },
     {
-      "date": "Wed, Jan 7",
+      "date": "Thu, Jan 7",
+      "title": "Gimme Shelter (2013)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/gimme-shelter/",
+      "showtimes": [
+        {
+          "time": "6:45 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62527"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Jan 7",
+      "title": "Manson (1973)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/manson/",
+      "showtimes": [
+        {
+          "time": "9:00 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62532"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Jan 7",
+      "title": "Raise The Red Lantern (1991)",
+      "theater": "Film Forum",
+      "letterboxdURL": "https://letterboxd.com/film/raise-the-red-lantern/",
+      "showtimes": [
+        {
+          "time": "12:30 PM",
+          "link": "https://filmforum.org/film/raise-the-red-lantern"
+        },
+        {
+          "time": "3:10 PM",
+          "link": "https://filmforum.org/film/raise-the-red-lantern"
+        },
+        {
+          "time": "7:50 PM",
+          "link": "https://filmforum.org/film/raise-the-red-lantern"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Jan 7",
       "title": "The Cat in the Hat | Shot By... (2003)",
       "theater": "Roxy",
       "letterboxdURL": "https://letterboxd.com/film/the-cat-in-the-hat-2003/",
@@ -2227,13 +1351,29 @@
     },
     {
       "date": "Thu, Jan 7",
-      "title": "The Woman Chaser (1999)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/the-woman-chaser/",
+      "title": "Un Flic (1972)",
+      "theater": "Film Forum",
+      "letterboxdURL": "https://letterboxd.com/film/un-flic-1972/",
       "showtimes": [
         {
-          "time": "7:00 PM",
-          "link": "https://www.moma.org/calendar/events/11976"
+          "time": "12:20 PM",
+          "link": "https://filmforum.org/film/un-flic"
+        },
+        {
+          "time": "2:30 PM",
+          "link": "https://filmforum.org/film/un-flic"
+        },
+        {
+          "time": "4:40 PM",
+          "link": "https://filmforum.org/film/un-flic"
+        },
+        {
+          "time": "6:50 PM",
+          "link": "https://filmforum.org/film/un-flic"
+        },
+        {
+          "time": "9:00 PM",
+          "link": "https://filmforum.org/film/un-flic"
         }
       ]
     },
@@ -2250,7 +1390,19 @@
       ]
     },
     {
-      "date": "Thu, Jan 8",
+      "date": "Fri, Jan 8",
+      "title": "Behemoth! (2015)",
+      "theater": "MoMI",
+      "letterboxdURL": "https://letterboxd.com/film/behemoth-2015/",
+      "showtimes": [
+        {
+          "time": "6:30 PM",
+          "link": "https://movingimage.org/event/behemoth-2026/"
+        }
+      ]
+    },
+    {
+      "date": "Fri, Jan 8",
       "title": "Beyond the Black Rainbow (2012)",
       "theater": "Nitehawk WB",
       "letterboxdURL": "https://letterboxd.com/film/beyond-the-black-rainbow/",
@@ -2263,25 +1415,13 @@
     },
     {
       "date": "Fri, Jan 8",
-      "title": "Blissfully Yours (2002)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/blissfully-yours/",
+      "title": "Four American Composers: Philip Glass (1983)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/four-american-composers-philip-glass/",
       "showtimes": [
         {
-          "time": "4:00 PM",
-          "link": "https://www.moma.org/calendar/events/11977"
-        }
-      ]
-    },
-    {
-      "date": "Fri, Jan 8",
-      "title": "Die Abenteuer des Prinzen Achmed (The Adventuresof Prince Achmed) (1926)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/search/Die%20Abenteuer%20des%20Prinzen%20Achmed%20%28The%20Adventuresof%20Prince%20Achmed%29+1926/",
-      "showtimes": [
-        {
-          "time": "1:30 PM",
-          "link": "https://www.moma.org/calendar/events/12023"
+          "time": "7:00 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62610"
         }
       ]
     },
@@ -2323,6 +1463,18 @@
     },
     {
       "date": "Fri, Jan 8",
+      "title": "Mishima: A Life In Four Chapters (1985)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/mishima-a-life-in-four-chapters/",
+      "showtimes": [
+        {
+          "time": "8:45 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62614"
+        }
+      ]
+    },
+    {
+      "date": "Fri, Jan 8",
       "title": "Parasite (2019)",
       "theater": "Metrograph",
       "letterboxdURL": "https://letterboxd.com/film/parasite-2019/",
@@ -2359,6 +1511,18 @@
     },
     {
       "date": "Fri, Jan 8",
+      "title": "Spirited Away - 35MM (2001)",
+      "theater": "Roxy",
+      "letterboxdURL": "https://letterboxd.com/film/spirited-away/",
+      "showtimes": [
+        {
+          "time": "9:30 PM",
+          "link": "https://ticketing.uswest.veezi.com/purchase/8132?siteToken=tt17e5ajy3v48kh5b2kremvnz4"
+        }
+      ]
+    },
+    {
+      "date": "Fri, Jan 8",
       "title": "The Conformist (1970)",
       "theater": "Metrograph",
       "letterboxdURL": "https://letterboxd.com/film/the-conformist/",
@@ -2370,26 +1534,14 @@
       ]
     },
     {
-      "date": "Thu, Jan 8",
-      "title": "The Tenant - 35MM (1976)",
-      "theater": "Roxy",
-      "letterboxdURL": "https://letterboxd.com/film/the-tenant/",
-      "showtimes": [
-        {
-          "time": "9:30 PM",
-          "link": "https://ticketing.uswest.veezi.com/purchase/8116?siteToken=tt17e5ajy3v48kh5b2kremvnz4"
-        }
-      ]
-    },
-    {
       "date": "Fri, Jan 8",
-      "title": "Underground U.S.A (1980)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/underground-usa-1980/",
+      "title": "The Crazies (2010)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/the-crazies-2010/",
       "showtimes": [
         {
-          "time": "7:00 PM",
-          "link": "https://www.moma.org/calendar/events/11978"
+          "time": "9:00 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62538"
         }
       ]
     },
@@ -2406,7 +1558,7 @@
       ]
     },
     {
-      "date": "Fri, Jan 9",
+      "date": "Sat, Jan 9",
       "title": "Bridget Jones\u2019 Diary (2001)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/film/bridget-jones-diary/",
@@ -2418,7 +1570,19 @@
       ]
     },
     {
-      "date": "Fri, Jan 9",
+      "date": "Sat, Jan 9",
+      "title": "Candyman (1992)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/candyman/",
+      "showtimes": [
+        {
+          "time": "8:45 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62623"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 9",
       "title": "Chinatown (1974)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/film/chinatown/",
@@ -2443,25 +1607,25 @@
     },
     {
       "date": "Sat, Jan 9",
-      "title": "Eight Girls in a Boat (1934)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/eight-girls-in-a-boat/",
+      "title": "Eggshells (1971)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/eggshells/",
       "showtimes": [
         {
-          "time": "1:00 PM",
-          "link": "https://www.moma.org/calendar/events/11979"
+          "time": "4:30 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62529"
         }
       ]
     },
     {
       "date": "Sat, Jan 9",
-      "title": "Elmer Gantry (1960)",
-      "theater": "MoMA",
-      "letterboxdURL": "https://letterboxd.com/film/elmer-gantry/",
+      "title": "Female Trouble (1976)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/female-trouble/",
       "showtimes": [
         {
-          "time": "7:00 PM",
-          "link": "https://www.moma.org/calendar/events/11981"
+          "time": "6:45 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62542"
         }
       ]
     },
@@ -2503,25 +1667,25 @@
     },
     {
       "date": "Sat, Jan 9",
-      "title": "Marie Antoinette (2006)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/marie-antoinette-2006/",
+      "title": "Lust for Life (1956)",
+      "theater": "MoMI",
+      "letterboxdURL": "https://letterboxd.com/film/lust-for-life/",
       "showtimes": [
         {
-          "time": "1:15 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31798"
+          "time": "3:00 PM",
+          "link": "https://movingimage.org/event/lust-for-life/"
         }
       ]
     },
     {
       "date": "Sat, Jan 9",
-      "title": "The Conformist (1970)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/the-conformist/",
+      "title": "North Star: Mark Di Suvero (1978)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/north-star-mark-di-suvero/",
       "showtimes": [
         {
-          "time": "6:00 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31805"
+          "time": "4:15 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62617"
         }
       ]
     },
@@ -2587,18 +1751,6 @@
     },
     {
       "date": "Sat, Jan 9",
-      "title": "The Return (2003)",
-      "theater": "Metrograph",
-      "letterboxdURL": "https://letterboxd.com/film/the-return-2003/",
-      "showtimes": [
-        {
-          "time": "2:35 PM",
-          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31799"
-        }
-      ]
-    },
-    {
-      "date": "Sat, Jan 9",
       "title": "The Spider's Stratagem (1970)",
       "theater": "Metrograph",
       "letterboxdURL": "https://letterboxd.com/film/the-spiders-stratagem/",
@@ -2610,7 +1762,31 @@
       ]
     },
     {
-      "date": "Fri, Jan 9",
+      "date": "Sat, Jan 9",
+      "title": "The Texas Chain Saw Massacre (1974)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/the-texas-chain-saw-massacre/",
+      "showtimes": [
+        {
+          "time": "9:15 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62520"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 9",
+      "title": "The Thin Blue Line (1988)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/the-thin-blue-line/",
+      "showtimes": [
+        {
+          "time": "6:15 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62620"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 9",
       "title": "Toni Erdmann (2016)",
       "theater": "Roxy",
       "letterboxdURL": "https://letterboxd.com/film/toni-erdmann/",
@@ -2634,7 +1810,7 @@
       ]
     },
     {
-      "date": "Sat, Jan 10",
+      "date": "Sun, Jan 10",
       "title": "Chinatown (1974)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/film/chinatown/",
@@ -2654,6 +1830,18 @@
         {
           "time": "3:40 PM",
           "link": "https://my.filmforum.org/events/christiane-f"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 10",
+      "title": "Gimme Shelter (2013)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/gimme-shelter/",
+      "showtimes": [
+        {
+          "time": "8:30 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62528"
         }
       ]
     },
@@ -2682,7 +1870,19 @@
       ]
     },
     {
-      "date": "Sat, Jan 10",
+      "date": "Sun, Jan 10",
+      "title": "Helter Skelter (2012)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/helter-skelter-2012/",
+      "showtimes": [
+        {
+          "time": "4:30 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62546"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 10",
       "title": "Hey Arnold! The Movie (2002)",
       "theater": "Nitehawk WB",
       "letterboxdURL": "https://letterboxd.com/film/hey-arnold-the-movie/",
@@ -2690,6 +1890,18 @@
         {
           "time": "11:15 AM",
           "link": "https://nitehawkcinema.com/williamsburg/purchase/25241832/"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 10",
+      "title": "Kundun (1997)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/kundun/",
+      "showtimes": [
+        {
+          "time": "7:45 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62630"
         }
       ]
     },
@@ -2755,6 +1967,18 @@
     },
     {
       "date": "Sun, Jan 10",
+      "title": "Spirited Away - 35MM (2001)",
+      "theater": "Roxy",
+      "letterboxdURL": "https://letterboxd.com/film/spirited-away/",
+      "showtimes": [
+        {
+          "time": "5:00 PM",
+          "link": "https://ticketing.uswest.veezi.com/purchase/8133?siteToken=tt17e5ajy3v48kh5b2kremvnz4"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 10",
       "title": "The Hole (1998)",
       "theater": "Metrograph",
       "letterboxdURL": "https://letterboxd.com/film/the-hole-1998/",
@@ -2778,7 +2002,7 @@
       ]
     },
     {
-      "date": "Sat, Jan 10",
+      "date": "Sun, Jan 10",
       "title": "The Hustler (1961)",
       "theater": "Nitehawk WB",
       "letterboxdURL": "https://letterboxd.com/film/the-hustler/",
@@ -2802,31 +2026,19 @@
       ]
     },
     {
-      "date": "Sat, Jan 10",
+      "date": "Sun, Jan 10",
       "title": "The Tenant - 35MM (1976)",
       "theater": "Roxy",
       "letterboxdURL": "https://letterboxd.com/film/the-tenant/",
       "showtimes": [
         {
-          "time": "8:15 PM",
+          "time": "7:30 PM",
           "link": "https://ticketing.uswest.veezi.com/purchase/8105?siteToken=tt17e5ajy3v48kh5b2kremvnz4"
         }
       ]
     },
     {
-      "date": "Sat, Jan 10",
-      "title": "Toni Erdmann (2016)",
-      "theater": "Roxy",
-      "letterboxdURL": "https://letterboxd.com/film/toni-erdmann/",
-      "showtimes": [
-        {
-          "time": "5:00 PM",
-          "link": "https://ticketing.uswest.veezi.com/purchase/8104?siteToken=tt17e5ajy3v48kh5b2kremvnz4"
-        }
-      ]
-    },
-    {
-      "date": "Sun, Jan 11",
+      "date": "Mon, Jan 11",
       "title": "2010: The Year We Make Contact (1984)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/film/2010-the-year-we-make-contact-1984/",
@@ -2851,6 +2063,18 @@
     },
     {
       "date": "Mon, Jan 11",
+      "title": "Black Narcissus (1947)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/black-narcissus/",
+      "showtimes": [
+        {
+          "time": "7:30 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31929"
+        }
+      ]
+    },
+    {
+      "date": "Mon, Jan 11",
       "title": "Christiane F. (1981)",
       "theater": "Film Forum",
       "letterboxdURL": "https://letterboxd.com/film/christiane-f/",
@@ -2862,7 +2086,31 @@
       ]
     },
     {
-      "date": "Sun, Jan 11",
+      "date": "Mon, Jan 11",
+      "title": "Einstein On The Beach: The Changing Image Of Opera (1985)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/einstein-on-the-beach-the-changing-image-of-opera/",
+      "showtimes": [
+        {
+          "time": "6:15 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62634"
+        }
+      ]
+    },
+    {
+      "date": "Mon, Jan 11",
+      "title": "Female Trouble (1976)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/female-trouble/",
+      "showtimes": [
+        {
+          "time": "9:00 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62543"
+        }
+      ]
+    },
+    {
+      "date": "Mon, Jan 11",
       "title": "Freeway (1996)",
       "theater": "Nitehawk WB",
       "letterboxdURL": "https://letterboxd.com/film/freeway/",
@@ -2870,6 +2118,90 @@
         {
           "time": "9:30 PM",
           "link": "https://nitehawkcinema.com/williamsburg/purchase/25421587/"
+        }
+      ]
+    },
+    {
+      "date": "Mon, Jan 11",
+      "title": "Ikiru (1952)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/ikiru/",
+      "showtimes": [
+        {
+          "time": "2:00 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31927"
+        }
+      ]
+    },
+    {
+      "date": "Mon, Jan 11",
+      "title": "Inquiring Nuns (1968)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/inquiring-nuns/",
+      "showtimes": [
+        {
+          "time": "8:30 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62637"
+        }
+      ]
+    },
+    {
+      "date": "Mon, Jan 11",
+      "title": "King Kong (1933)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/king-kong/",
+      "showtimes": [
+        {
+          "time": "7:45 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31932"
+        }
+      ]
+    },
+    {
+      "date": "Mon, Jan 11",
+      "title": "Phantom Thread [35mm] (2017)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/phantom-thread/",
+      "showtimes": [
+        {
+          "time": "4:50 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31928"
+        }
+      ]
+    },
+    {
+      "date": "Mon, Jan 11",
+      "title": "The Crazies (2010)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/the-crazies-2010/",
+      "showtimes": [
+        {
+          "time": "6:30 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62539"
+        }
+      ]
+    },
+    {
+      "date": "Mon, Jan 11",
+      "title": "The Godfather Part II (1974)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/the-godfather-part-ii/",
+      "showtimes": [
+        {
+          "time": "1:00 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31926"
+        }
+      ]
+    },
+    {
+      "date": "Mon, Jan 11",
+      "title": "The Hole [35mm] (1998)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/the-hole-1998/",
+      "showtimes": [
+        {
+          "time": "9:50 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31931"
         }
       ]
     },
@@ -2886,7 +2218,79 @@
       ]
     },
     {
-      "date": "Mon, Jan 12",
+      "date": "Tue, Jan 12",
+      "title": "A Composer\u2019S Notes: Philip Glass And The Making Of An Opera (1986)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/a-composers-notes-philip-glass-and-the-making-of-an-opera/",
+      "showtimes": [
+        {
+          "time": "6:30 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62640"
+        }
+      ]
+    },
+    {
+      "date": "Tue, Jan 12",
+      "title": "Carol [DCP] (2015)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/carol-2015/",
+      "showtimes": [
+        {
+          "time": "1:10 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31934"
+        }
+      ]
+    },
+    {
+      "date": "Tue, Jan 12",
+      "title": "Die Hard With A Vengeance (1995)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/die-hard-with-a-vengeance/",
+      "showtimes": [
+        {
+          "time": "9:30 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31938"
+        }
+      ]
+    },
+    {
+      "date": "Tue, Jan 12",
+      "title": "Eggshells (1971)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/eggshells/",
+      "showtimes": [
+        {
+          "time": "6:45 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62530"
+        }
+      ]
+    },
+    {
+      "date": "Tue, Jan 12",
+      "title": "Fanny and Alexander (Theatrical version) (1982)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/fanny-and-alexander/",
+      "showtimes": [
+        {
+          "time": "3:35 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31935"
+        }
+      ]
+    },
+    {
+      "date": "Tue, Jan 12",
+      "title": "From Russia with Love (1963)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/from-russia-with-love/",
+      "showtimes": [
+        {
+          "time": "2:00 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31941"
+        }
+      ]
+    },
+    {
+      "date": "Tue, Jan 12",
       "title": "Gold Diggers of 1933 (1933)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/film/gold-diggers-of-1933/",
@@ -2894,6 +2298,54 @@
         {
           "time": "7:00 PM",
           "link": "https://nitehawkcinema.com/prospectpark/purchase/25218005/"
+        }
+      ]
+    },
+    {
+      "date": "Tue, Jan 12",
+      "title": "Il Posto (1961)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/il-posto/",
+      "showtimes": [
+        {
+          "time": "7:15 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31939"
+        }
+      ]
+    },
+    {
+      "date": "Tue, Jan 12",
+      "title": "Koyaanisqatsi (1983)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/koyaanisqatsi/",
+      "showtimes": [
+        {
+          "time": "8:45 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62643"
+        }
+      ]
+    },
+    {
+      "date": "Tue, Jan 12",
+      "title": "Manson (1973)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/manson/",
+      "showtimes": [
+        {
+          "time": "9:00 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62533"
+        }
+      ]
+    },
+    {
+      "date": "Tue, Jan 12",
+      "title": "Moolaad\u00e9 (2003)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/moolaade/",
+      "showtimes": [
+        {
+          "time": "4:30 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31940"
         }
       ]
     },
@@ -2910,7 +2362,7 @@
       ]
     },
     {
-      "date": "Mon, Jan 12",
+      "date": "Tue, Jan 12",
       "title": "Return to Oz (1985)",
       "theater": "Nitehawk WB",
       "letterboxdURL": "https://letterboxd.com/film/return-to-oz/",
@@ -2918,6 +2370,18 @@
         {
           "time": "7:00 PM",
           "link": "https://nitehawkcinema.com/williamsburg/purchase/25280770/"
+        }
+      ]
+    },
+    {
+      "date": "Tue, Jan 12",
+      "title": "Stalker (1979)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/stalker/",
+      "showtimes": [
+        {
+          "time": "9:15 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31937"
         }
       ]
     },
@@ -2934,7 +2398,7 @@
       ]
     },
     {
-      "date": "Mon, Jan 12",
+      "date": "Tue, Jan 12",
       "title": "The Ring - 35MM (2002)",
       "theater": "Roxy",
       "letterboxdURL": "https://letterboxd.com/film/the-ring-2002/",
@@ -2971,6 +2435,66 @@
     },
     {
       "date": "Wed, Jan 13",
+      "title": "Boogie Nights (1997)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/boogie-nights-1997/",
+      "showtimes": [
+        {
+          "time": "2:00 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31942"
+        }
+      ]
+    },
+    {
+      "date": "Wed, Jan 13",
+      "title": "Candyman (1992)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/candyman/",
+      "showtimes": [
+        {
+          "time": "9:15 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62624"
+        }
+      ]
+    },
+    {
+      "date": "Wed, Jan 13",
+      "title": "Eyes Wide Shut (1999)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/eyes-wide-shut/",
+      "showtimes": [
+        {
+          "time": "9:30 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31946"
+        }
+      ]
+    },
+    {
+      "date": "Wed, Jan 13",
+      "title": "Female Trouble (1976)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/female-trouble/",
+      "showtimes": [
+        {
+          "time": "6:30 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62544"
+        }
+      ]
+    },
+    {
+      "date": "Wed, Jan 13",
+      "title": "Kundun (1997)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/kundun/",
+      "showtimes": [
+        {
+          "time": "6:15 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62631"
+        }
+      ]
+    },
+    {
+      "date": "Wed, Jan 13",
       "title": "Labyrinth (1986)",
       "theater": "Film Forum",
       "letterboxdURL": "https://letterboxd.com/film/labyrinth/",
@@ -2982,7 +2506,43 @@
       ]
     },
     {
-      "date": "Tue, Jan 13",
+      "date": "Wed, Jan 13",
+      "title": "Metropolitan (1990)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/metropolitan/",
+      "showtimes": [
+        {
+          "time": "5:00 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31944"
+        }
+      ]
+    },
+    {
+      "date": "Wed, Jan 13",
+      "title": "Parasite (2019)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/parasite-2019/",
+      "showtimes": [
+        {
+          "time": "9:45 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31947"
+        }
+      ]
+    },
+    {
+      "date": "Wed, Jan 13",
+      "title": "Pather Panchali (1955)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/pather-panchali/",
+      "showtimes": [
+        {
+          "time": "7:15 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31948"
+        }
+      ]
+    },
+    {
+      "date": "Wed, Jan 13",
       "title": "Richard Pryor: Live On The Sunset Strip (1982)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/film/richard-pryor-live-on-the-sunset-strip/",
@@ -2990,6 +2550,102 @@
         {
           "time": "9:15 PM",
           "link": "https://nitehawkcinema.com/prospectpark/purchase/25218047/"
+        }
+      ]
+    },
+    {
+      "date": "Wed, Jan 13",
+      "title": "Tabu: A Story of the South Seas (1931)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/tabu-a-story-of-the-south-seas/",
+      "showtimes": [
+        {
+          "time": "5:15 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31949"
+        }
+      ]
+    },
+    {
+      "date": "Wed, Jan 13",
+      "title": "The Conformist (1970)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/the-conformist/",
+      "showtimes": [
+        {
+          "time": "7:10 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31945"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Jan 14",
+      "title": "Assault on Precinct 13 (1976)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/assault-on-precinct-13/",
+      "showtimes": [
+        {
+          "time": "6:00 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31954"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Jan 14",
+      "title": "Blade Runner: The Final Cut (1982)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/blade-runner-the-final-cut/",
+      "showtimes": [
+        {
+          "time": "9:50 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31958"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Jan 14",
+      "title": "Four American Composers: Philip Glass (1983)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/four-american-composers-philip-glass/",
+      "showtimes": [
+        {
+          "time": "9:00 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62611"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Jan 14",
+      "title": "Magnolia (1999)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/magnolia/",
+      "showtimes": [
+        {
+          "time": "4:00 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31952"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Jan 14",
+      "title": "Marie Antoinette (2006)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/marie-antoinette-2006/",
+      "showtimes": [
+        {
+          "time": "1:30 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31950"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Jan 14",
+      "title": "Millennium Mambo (2001)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/millennium-mambo/",
+      "showtimes": [
+        {
+          "time": "9:45 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31957"
         }
       ]
     },
@@ -3006,7 +2662,7 @@
       ]
     },
     {
-      "date": "Wed, Jan 14",
+      "date": "Thu, Jan 14",
       "title": "Mystic River - 35MM (2003)",
       "theater": "Roxy",
       "letterboxdURL": "https://letterboxd.com/film/mystic-river/",
@@ -3014,6 +2670,18 @@
         {
           "time": "7:30 PM",
           "link": "https://ticketing.uswest.veezi.com/purchase/8108?siteToken=tt17e5ajy3v48kh5b2kremvnz4"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Jan 14",
+      "title": "The Crazies (2010)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/the-crazies-2010/",
+      "showtimes": [
+        {
+          "time": "9:15 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62540"
         }
       ]
     },
@@ -3030,7 +2698,19 @@
       ]
     },
     {
-      "date": "Wed, Jan 14",
+      "date": "Thu, Jan 14",
+      "title": "The Magnificent Ambersons (1942)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/the-magnificent-ambersons/",
+      "showtimes": [
+        {
+          "time": "7:50 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31956"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Jan 14",
       "title": "The Ring - 35MM (2002)",
       "theater": "Roxy",
       "letterboxdURL": "https://letterboxd.com/film/the-ring-2002/",
@@ -3042,7 +2722,7 @@
       ]
     },
     {
-      "date": "Wed, Jan 14",
+      "date": "Thu, Jan 14",
       "title": "The Stranger (Al Garib) (2021)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/film/the-stranger-2021/",
@@ -3050,6 +2730,42 @@
         {
           "time": "7:00 PM",
           "link": "https://nitehawkcinema.com/prospectpark/purchase/25241595/"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Jan 14",
+      "title": "The Texas Chain Saw Massacre (1974)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/the-texas-chain-saw-massacre/",
+      "showtimes": [
+        {
+          "time": "7:00 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62521"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Jan 14",
+      "title": "The Tree of Life (2011)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/the-tree-of-life-2011/",
+      "showtimes": [
+        {
+          "time": "1:00 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31951"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Jan 14",
+      "title": "Under The Skin (2013)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/under-the-skin-2013/",
+      "showtimes": [
+        {
+          "time": "3:45 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31953"
         }
       ]
     },
@@ -3067,6 +2783,18 @@
     },
     {
       "date": "Fri, Jan 15",
+      "title": "Candyman (1992)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/candyman/",
+      "showtimes": [
+        {
+          "time": "6:30 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62625"
+        }
+      ]
+    },
+    {
+      "date": "Fri, Jan 15",
       "title": "Christiane F. (1981)",
       "theater": "Film Forum",
       "letterboxdURL": "https://letterboxd.com/film/christiane-f/",
@@ -3078,7 +2806,19 @@
       ]
     },
     {
-      "date": "Thu, Jan 15",
+      "date": "Fri, Jan 15",
+      "title": "Cocktail (1988)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/cocktail/",
+      "showtimes": [
+        {
+          "time": "8:10 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31824"
+        }
+      ]
+    },
+    {
+      "date": "Fri, Jan 15",
       "title": "Fade to Black (1980)",
       "theater": "Nitehawk WB",
       "letterboxdURL": "https://letterboxd.com/film/fade-to-black/",
@@ -3086,6 +2826,18 @@
         {
           "time": "11:55 PM",
           "link": "https://nitehawkcinema.com/williamsburg/purchase/25241752/"
+        }
+      ]
+    },
+    {
+      "date": "Fri, Jan 15",
+      "title": "Testament of Orpheus (1960)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/testament-of-orpheus/",
+      "showtimes": [
+        {
+          "time": "6:15 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31890"
         }
       ]
     },
@@ -3146,6 +2898,18 @@
         {
           "time": "10:20 PM",
           "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31823"
+        }
+      ]
+    },
+    {
+      "date": "Fri, Jan 15",
+      "title": "The Thin Blue Line (1988)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/the-thin-blue-line/",
+      "showtimes": [
+        {
+          "time": "9:00 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62621"
         }
       ]
     },
@@ -3235,6 +2999,42 @@
     },
     {
       "date": "Sat, Jan 16",
+      "title": "Face/Off (1997)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/search/Face/Off+1997/",
+      "showtimes": [
+        {
+          "time": "8:15 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31835"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 16",
+      "title": "Four American Composers: Philip Glass (1983)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/four-american-composers-philip-glass/",
+      "showtimes": [
+        {
+          "time": "4:15 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62612"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 16",
+      "title": "Kundun (1997)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/kundun/",
+      "showtimes": [
+        {
+          "time": "8:45 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62632"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 16",
       "title": "Labyrinth (1986)",
       "theater": "Film Forum",
       "letterboxdURL": "https://letterboxd.com/film/labyrinth/",
@@ -3259,6 +3059,30 @@
     },
     {
       "date": "Sat, Jan 16",
+      "title": "Mishima: A Life In Four Chapters (1985)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/mishima-a-life-in-four-chapters/",
+      "showtimes": [
+        {
+          "time": "6:00 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62615"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 16",
+      "title": "Mystic River - 35MM (2003)",
+      "theater": "Roxy",
+      "letterboxdURL": "https://letterboxd.com/film/mystic-river/",
+      "showtimes": [
+        {
+          "time": "4:15 PM",
+          "link": "https://ticketing.uswest.veezi.com/purchase/8135?siteToken=tt17e5ajy3v48kh5b2kremvnz4"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 16",
       "title": "Predator [35mm] (1987)",
       "theater": "Metrograph",
       "letterboxdURL": "https://letterboxd.com/film/predator-1987/",
@@ -3270,7 +3094,7 @@
       ]
     },
     {
-      "date": "Fri, Jan 16",
+      "date": "Sat, Jan 16",
       "title": "Psycho (1960)",
       "theater": "Nitehawk WB",
       "letterboxdURL": "https://letterboxd.com/film/psycho/",
@@ -3294,7 +3118,7 @@
       ]
     },
     {
-      "date": "Fri, Jan 16",
+      "date": "Sat, Jan 16",
       "title": "Raise the Red Lantern (1992)",
       "theater": "Nitehawk WB",
       "letterboxdURL": "https://letterboxd.com/film/raise-the-red-lantern/",
@@ -3306,7 +3130,7 @@
       ]
     },
     {
-      "date": "Fri, Jan 16",
+      "date": "Sat, Jan 16",
       "title": "The Last Picture Show (1971)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/film/the-last-picture-show/",
@@ -3318,7 +3142,7 @@
       ]
     },
     {
-      "date": "Fri, Jan 16",
+      "date": "Sat, Jan 16",
       "title": "The Ring - 35MM (2002)",
       "theater": "Roxy",
       "letterboxdURL": "https://letterboxd.com/film/the-ring-2002/",
@@ -3326,6 +3150,18 @@
         {
           "time": "9:30 PM",
           "link": "https://ticketing.uswest.veezi.com/purchase/8095?siteToken=tt17e5ajy3v48kh5b2kremvnz4"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 16",
+      "title": "Toni Erdmann (2016)",
+      "theater": "Roxy",
+      "letterboxdURL": "https://letterboxd.com/film/toni-erdmann/",
+      "showtimes": [
+        {
+          "time": "1:00 PM",
+          "link": "https://ticketing.uswest.veezi.com/purchase/8134?siteToken=tt17e5ajy3v48kh5b2kremvnz4"
         }
       ]
     },
@@ -3427,6 +3263,18 @@
     },
     {
       "date": "Sun, Jan 17",
+      "title": "Inquiring Nuns (1968)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/inquiring-nuns/",
+      "showtimes": [
+        {
+          "time": "4:00 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62638"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 17",
       "title": "Loveless (2017)",
       "theater": "Metrograph",
       "letterboxdURL": "https://letterboxd.com/film/loveless-2017/",
@@ -3438,7 +3286,7 @@
       ]
     },
     {
-      "date": "Sat, Jan 17",
+      "date": "Sun, Jan 17",
       "title": "Mystic River - 35MM (2003)",
       "theater": "Roxy",
       "letterboxdURL": "https://letterboxd.com/film/mystic-river/",
@@ -3446,6 +3294,18 @@
         {
           "time": "5:30 PM",
           "link": "https://ticketing.uswest.veezi.com/purchase/8123?siteToken=tt17e5ajy3v48kh5b2kremvnz4"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 17",
+      "title": "North Star: Mark Di Suvero (1978)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/north-star-mark-di-suvero/",
+      "showtimes": [
+        {
+          "time": "8:45 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62618"
         }
       ]
     },
@@ -3462,7 +3322,7 @@
       ]
     },
     {
-      "date": "Sat, Jan 17",
+      "date": "Sun, Jan 17",
       "title": "Psycho (1960)",
       "theater": "Nitehawk WB",
       "letterboxdURL": "https://letterboxd.com/film/psycho/",
@@ -3474,7 +3334,7 @@
       ]
     },
     {
-      "date": "Sat, Jan 17",
+      "date": "Sun, Jan 17",
       "title": "Raise the Red Lantern (1992)",
       "theater": "Nitehawk WB",
       "letterboxdURL": "https://letterboxd.com/film/raise-the-red-lantern/",
@@ -3494,6 +3354,18 @@
         {
           "time": "11:15 AM",
           "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31838"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 17",
+      "title": "Strange Days (1995)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/strange-days/",
+      "showtimes": [
+        {
+          "time": "8:45 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31842"
         }
       ]
     },
@@ -3534,7 +3406,7 @@
       ]
     },
     {
-      "date": "Sat, Jan 17",
+      "date": "Sun, Jan 17",
       "title": "The Last Picture Show (1971)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/film/the-last-picture-show/",
@@ -3594,7 +3466,19 @@
       ]
     },
     {
-      "date": "Sun, Jan 18",
+      "date": "Mon, Jan 18",
+      "title": "A Composer\u2019S Notes: Philip Glass And The Making Of An Opera (1986)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/a-composers-notes-philip-glass-and-the-making-of-an-opera/",
+      "showtimes": [
+        {
+          "time": "6:30 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62641"
+        }
+      ]
+    },
+    {
+      "date": "Mon, Jan 18",
       "title": "Amadeus + Live Performance (1984)",
       "theater": "Roxy",
       "letterboxdURL": "https://letterboxd.com/film/amadeus/",
@@ -3618,7 +3502,19 @@
       ]
     },
     {
-      "date": "Sun, Jan 18",
+      "date": "Mon, Jan 18",
+      "title": "Cocktail (1988)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/cocktail/",
+      "showtimes": [
+        {
+          "time": "9:45 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31852"
+        }
+      ]
+    },
+    {
+      "date": "Mon, Jan 18",
       "title": "I Heard It Through the Grapevine (1982)",
       "theater": "BAM",
       "letterboxdURL": "https://letterboxd.com/film/i-heard-it-through-the-grapevine/",
@@ -3631,6 +3527,18 @@
     },
     {
       "date": "Mon, Jan 18",
+      "title": "Koyaanisqatsi (1983)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/koyaanisqatsi/",
+      "showtimes": [
+        {
+          "time": "8:45 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62644"
+        }
+      ]
+    },
+    {
+      "date": "Mon, Jan 18",
       "title": "Labyrinth (1986)",
       "theater": "Film Forum",
       "letterboxdURL": "https://letterboxd.com/film/labyrinth/",
@@ -3638,6 +3546,18 @@
         {
           "time": "12:50 PM",
           "link": "https://my.filmforum.org/events/labyrinth"
+        }
+      ]
+    },
+    {
+      "date": "Mon, Jan 18",
+      "title": "My Neighbor Totoro (1988)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/my-neighbor-totoro/",
+      "showtimes": [
+        {
+          "time": "10:50 AM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31889"
         }
       ]
     },
@@ -3742,7 +3662,19 @@
       ]
     },
     {
-      "date": "Mon, Jan 19",
+      "date": "Tue, Jan 19",
+      "title": "Einstein On The Beach: The Changing Image Of Opera (1985)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/einstein-on-the-beach-the-changing-image-of-opera/",
+      "showtimes": [
+        {
+          "time": "9:15 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62635"
+        }
+      ]
+    },
+    {
+      "date": "Tue, Jan 19",
       "title": "Mousehunt (1997)",
       "theater": "Nitehawk WB",
       "letterboxdURL": "https://letterboxd.com/film/mousehunt/",
@@ -3766,7 +3698,7 @@
       ]
     },
     {
-      "date": "Mon, Jan 19",
+      "date": "Tue, Jan 19",
       "title": "The Two Jakes (1990)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/film/the-two-jakes/",
@@ -3778,7 +3710,7 @@
       ]
     },
     {
-      "date": "Mon, Jan 19",
+      "date": "Tue, Jan 19",
       "title": "Two Lovers - 35MM (2008)",
       "theater": "Roxy",
       "letterboxdURL": "https://letterboxd.com/film/two-lovers/",
@@ -3814,7 +3746,7 @@
       ]
     },
     {
-      "date": "Tue, Jan 20",
+      "date": "Wed, Jan 20",
       "title": "Spookies (1986)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/film/spookies/",
@@ -3826,7 +3758,7 @@
       ]
     },
     {
-      "date": "Tue, Jan 20",
+      "date": "Wed, Jan 20",
       "title": "The Color of Money (1986)",
       "theater": "Nitehawk WB",
       "letterboxdURL": "https://letterboxd.com/film/the-color-of-money/",
@@ -3850,7 +3782,7 @@
       ]
     },
     {
-      "date": "Tue, Jan 20",
+      "date": "Wed, Jan 20",
       "title": "The Lovers on the Bridge (4K Restoration) (1991)",
       "theater": "Roxy",
       "letterboxdURL": "https://letterboxd.com/film/the-lovers-on-the-bridge/",
@@ -3926,7 +3858,55 @@
       ]
     },
     {
-      "date": "Thu, Jan 22",
+      "date": "Fri, Jan 22",
+      "title": "His Mother\u2019S House / Mors Hus (1974)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/his-mothers-house/",
+      "showtimes": [
+        {
+          "time": "6:45 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62549"
+        }
+      ]
+    },
+    {
+      "date": "Fri, Jan 22",
+      "title": "Ishtar (1987)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/ishtar/",
+      "showtimes": [
+        {
+          "time": "10:50 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31897"
+        }
+      ]
+    },
+    {
+      "date": "Fri, Jan 22",
+      "title": "Loveless (2017)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/loveless-2017/",
+      "showtimes": [
+        {
+          "time": "3:30 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31894"
+        }
+      ]
+    },
+    {
+      "date": "Fri, Jan 22",
+      "title": "One from the Heart (1982)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/one-from-the-heart/",
+      "showtimes": [
+        {
+          "time": "6:00 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31900"
+        }
+      ]
+    },
+    {
+      "date": "Fri, Jan 22",
       "title": "Psycho II (1983)",
       "theater": "Nitehawk WB",
       "letterboxdURL": "https://letterboxd.com/film/psycho-ii/",
@@ -3934,6 +3914,102 @@
         {
           "time": "11:55 PM",
           "link": "https://nitehawkcinema.com/williamsburg/purchase/25280799/"
+        }
+      ]
+    },
+    {
+      "date": "Fri, Jan 22",
+      "title": "Raise the Red Lantern (1991)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/raise-the-red-lantern/",
+      "showtimes": [
+        {
+          "time": "3:30 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31899"
+        }
+      ]
+    },
+    {
+      "date": "Fri, Jan 22",
+      "title": "Rebels of the Neon God (1992)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/rebels-of-the-neon-god/",
+      "showtimes": [
+        {
+          "time": "8:40 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31896"
+        }
+      ]
+    },
+    {
+      "date": "Fri, Jan 22",
+      "title": "The Return (2003)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/the-return-2003/",
+      "showtimes": [
+        {
+          "time": "1:15 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31898"
+        }
+      ]
+    },
+    {
+      "date": "Fri, Jan 22",
+      "title": "The Stone Wood Witches (1976)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/the-stone-wood-witches/",
+      "showtimes": [
+        {
+          "time": "9:00 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62552"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 23",
+      "title": "Animal Kingdom (2010)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/animal-kingdom/",
+      "showtimes": [
+        {
+          "time": "8:40 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31911"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 23",
+      "title": "Apocalypse Now: Redux (2001)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/apocalypse-now-redux-2001/",
+      "showtimes": [
+        {
+          "time": "2:25 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31904"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 23",
+      "title": "Basic Instinct (1992)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/basic-instinct/",
+      "showtimes": [
+        {
+          "time": "10:50 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31907"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 23",
+      "title": "Betrayal / L\u00f8perjenten (1981)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/betrayal/",
+      "showtimes": [
+        {
+          "time": "8:00 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62558"
         }
       ]
     },
@@ -3962,7 +4038,7 @@
       ]
     },
     {
-      "date": "Fri, Jan 23",
+      "date": "Sat, Jan 23",
       "title": "Carrie (1976)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/film/carrie-1976/",
@@ -3974,7 +4050,67 @@
       ]
     },
     {
-      "date": "Fri, Jan 23",
+      "date": "Sat, Jan 23",
+      "title": "Climax (2018)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/climax-2018/",
+      "showtimes": [
+        {
+          "time": "11:00 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31912"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 23",
+      "title": "Giant (1956)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/giant/",
+      "showtimes": [
+        {
+          "time": "2:15 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31909"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 23",
+      "title": "Javier Acevedo selects Carrie (1976)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/search/Javier%20Acevedo%20selects%20Carrie+1976/",
+      "showtimes": [
+        {
+          "time": "8:45 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31906"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 23",
+      "title": "La Religieuse (The Nun) (1966)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/la-religieuse/",
+      "showtimes": [
+        {
+          "time": "11:30 AM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31908"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 23",
+      "title": "The Godfather (1972)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/the-godfather/",
+      "showtimes": [
+        {
+          "time": "11:00 AM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31903"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 23",
       "title": "The Lovers on the Bridge (4K Restoration) (1991)",
       "theater": "Roxy",
       "letterboxdURL": "https://letterboxd.com/film/the-lovers-on-the-bridge/",
@@ -3982,6 +4118,42 @@
         {
           "time": "3:00 PM",
           "link": "https://ticketing.uswest.veezi.com/purchase/8129?siteToken=tt17e5ajy3v48kh5b2kremvnz4"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 23",
+      "title": "The Revelation / \u00c5penbaringen (1977)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/the-revelation-1977/",
+      "showtimes": [
+        {
+          "time": "5:15 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62556"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 23",
+      "title": "The Trial (1962)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/the-trial-1962/",
+      "showtimes": [
+        {
+          "time": "6:15 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31905"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 24",
+      "title": "Art Cinema for Tots: Tales from the Forest (1973)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/search/Art%20Cinema%20for%20Tots%3A%20Tales%20from%20the%20Forest+1973/",
+      "showtimes": [
+        {
+          "time": "11:30 AM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31919"
         }
       ]
     },
@@ -4010,7 +4182,115 @@
       ]
     },
     {
-      "date": "Sat, Jan 24",
+      "date": "Sun, Jan 24",
+      "title": "Curse of the Golden Flower (2006)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/curse-of-the-golden-flower/",
+      "showtimes": [
+        {
+          "time": "12:45 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31914"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 24",
+      "title": "Face/Off (1997)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/search/Face/Off+1997/",
+      "showtimes": [
+        {
+          "time": "5:15 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31916"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 24",
+      "title": "Farewell Illusions (1985)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/farewell-illusions/",
+      "showtimes": [
+        {
+          "time": "7:45 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62564"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 24",
+      "title": "Ishtar (1987)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/ishtar/",
+      "showtimes": [
+        {
+          "time": "8:10 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31923"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 24",
+      "title": "Kafka (1991)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/kafka/",
+      "showtimes": [
+        {
+          "time": "3:10 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31915"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 24",
+      "title": "Sleeping Beauty (1959)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/sleeping-beauty-1959/",
+      "showtimes": [
+        {
+          "time": "11:00 AM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31913"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 24",
+      "title": "The Banishment (2007)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/the-banishment/",
+      "showtimes": [
+        {
+          "time": "5:10 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31922"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 24",
+      "title": "The Chieftain / H\u00f8vdingen (1984)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/the-chieftain/",
+      "showtimes": [
+        {
+          "time": "4:45 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62561"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 24",
+      "title": "The King And The Mockingbird (1980)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/the-king-and-the-mockingbird/",
+      "showtimes": [
+        {
+          "time": "1:00 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31920"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 24",
       "title": "The Lovers on the Bridge (4K Restoration) (1991)",
       "theater": "Roxy",
       "letterboxdURL": "https://letterboxd.com/film/the-lovers-on-the-bridge/",
@@ -4022,7 +4302,7 @@
       ]
     },
     {
-      "date": "Sat, Jan 24",
+      "date": "Sun, Jan 24",
       "title": "Two Lovers - 35MM (2008)",
       "theater": "Roxy",
       "letterboxdURL": "https://letterboxd.com/film/two-lovers/",
@@ -4030,6 +4310,18 @@
         {
           "time": "7:30 PM",
           "link": "https://ticketing.uswest.veezi.com/purchase/8131?siteToken=tt17e5ajy3v48kh5b2kremvnz4"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 24",
+      "title": "Wild at Heart [4K DCP] (1990)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/wild-at-heart/",
+      "showtimes": [
+        {
+          "time": "8:00 PM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31917"
         }
       ]
     },
@@ -4074,7 +4366,19 @@
       ]
     },
     {
-      "date": "Sun, Jan 25",
+      "date": "Mon, Jan 25",
+      "title": "Hotel St. Pauli (1988)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/hotel-st-pauli/",
+      "showtimes": [
+        {
+          "time": "9:00 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62570"
+        }
+      ]
+    },
+    {
+      "date": "Mon, Jan 25",
       "title": "The Hateful Eight - 35MM (2015)",
       "theater": "Roxy",
       "letterboxdURL": "https://letterboxd.com/film/the-hateful-eight/",
@@ -4082,6 +4386,18 @@
         {
           "time": "6:00 PM",
           "link": "https://ticketing.uswest.veezi.com/purchase/8127?siteToken=tt17e5ajy3v48kh5b2kremvnz4"
+        }
+      ]
+    },
+    {
+      "date": "Mon, Jan 25",
+      "title": "X (2022)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/x-2022/",
+      "showtimes": [
+        {
+          "time": "6:30 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62567"
         }
       ]
     },
@@ -4110,7 +4426,7 @@
       ]
     },
     {
-      "date": "Mon, Jan 26",
+      "date": "Tue, Jan 26",
       "title": "Psycho II (1983)",
       "theater": "Nitehawk WB",
       "letterboxdURL": "https://letterboxd.com/film/psycho-ii/",
@@ -4122,7 +4438,19 @@
       ]
     },
     {
-      "date": "Mon, Jan 26",
+      "date": "Tue, Jan 26",
+      "title": "Second Sight / Trollsyn (1994)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/second-sight-1994/",
+      "showtimes": [
+        {
+          "time": "9:15 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62576"
+        }
+      ]
+    },
+    {
+      "date": "Tue, Jan 26",
       "title": "Texasville (1990)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/film/texasville/",
@@ -4159,6 +4487,18 @@
     },
     {
       "date": "Wed, Jan 27",
+      "title": "Farewell Illusions (1985)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/farewell-illusions/",
+      "showtimes": [
+        {
+          "time": "9:15 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62565"
+        }
+      ]
+    },
+    {
+      "date": "Wed, Jan 27",
       "title": "THE CAGED (2021)",
       "theater": "Village East",
       "letterboxdURL": "https://letterboxd.com/film/the-caged/",
@@ -4170,7 +4510,43 @@
       ]
     },
     {
-      "date": "Wed, Jan 28",
+      "date": "Wed, Jan 27",
+      "title": "The Stone Wood Witches (1976)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/the-stone-wood-witches/",
+      "showtimes": [
+        {
+          "time": "6:30 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62553"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Jan 28",
+      "title": "CLARISSA in 35MM (1995)",
+      "theater": "Angelika",
+      "letterboxdURL": "https://letterboxd.com/search/CLARISSA%20in%2035MM+1995/",
+      "showtimes": [
+        {
+          "time": "12:45 PM",
+          "link": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa-in-35mm"
+        },
+        {
+          "time": "3:45 PM",
+          "link": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa-in-35mm"
+        },
+        {
+          "time": "6:45 PM",
+          "link": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa-in-35mm"
+        },
+        {
+          "time": "9:45 PM",
+          "link": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa-in-35mm"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Jan 28",
       "title": "Dead on: Relentless II (1992)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/film/dead-on-relentless-ii/",
@@ -4182,7 +4558,131 @@
       ]
     },
     {
-      "date": "Fri, Jan 30",
+      "date": "Thu, Jan 28",
+      "title": "THE CAGED (2021)",
+      "theater": "Village East",
+      "letterboxdURL": "https://letterboxd.com/film/the-caged/",
+      "showtimes": [
+        {
+          "time": "7:00 PM",
+          "link": "https://www.angelikafilmcenter.com/villageeast/movies/details/the-caged"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Jan 28",
+      "title": "THE PRESTIGE: 20TH ANNIVERSARY in 35MM (2006)",
+      "theater": "Village East",
+      "letterboxdURL": "https://letterboxd.com/film/the-prestige/",
+      "showtimes": [
+        {
+          "time": "2:00 PM",
+          "link": "https://www.angelikafilmcenter.com/villageeast/movies/details/the-prestige-20th-anniversary-in-35mm"
+        },
+        {
+          "time": "4:50 PM",
+          "link": "https://www.angelikafilmcenter.com/villageeast/movies/details/the-prestige-20th-anniversary-in-35mm"
+        },
+        {
+          "time": "7:45 PM",
+          "link": "https://www.angelikafilmcenter.com/villageeast/movies/details/the-prestige-20th-anniversary-in-35mm"
+        },
+        {
+          "time": "10:40 PM",
+          "link": "https://www.angelikafilmcenter.com/villageeast/movies/details/the-prestige-20th-anniversary-in-35mm"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Jan 28",
+      "title": "The Chieftain / H\u00f8vdingen (1984)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/the-chieftain/",
+      "showtimes": [
+        {
+          "time": "9:00 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62562"
+        }
+      ]
+    },
+    {
+      "date": "Thu, Jan 28",
+      "title": "The Revelation / \u00c5penbaringen (1977)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/the-revelation-1977/",
+      "showtimes": [
+        {
+          "time": "6:30 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62555"
+        }
+      ]
+    },
+    {
+      "date": "Fri, Jan 29",
+      "title": "Far From Home (1989)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/far-from-home/",
+      "showtimes": [
+        {
+          "time": "7:00 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62580"
+        }
+      ]
+    },
+    {
+      "date": "Fri, Jan 29",
+      "title": "THE PRESTIGE: 20TH ANNIVERSARY in 35MM (2006)",
+      "theater": "Village East",
+      "letterboxdURL": "https://letterboxd.com/film/the-prestige/",
+      "showtimes": [
+        {
+          "time": "11:00 AM",
+          "link": "https://www.angelikafilmcenter.com/villageeast/movies/details/the-prestige-20th-anniversary-in-35mm"
+        },
+        {
+          "time": "1:50 PM",
+          "link": "https://www.angelikafilmcenter.com/villageeast/movies/details/the-prestige-20th-anniversary-in-35mm"
+        },
+        {
+          "time": "4:40 PM",
+          "link": "https://www.angelikafilmcenter.com/villageeast/movies/details/the-prestige-20th-anniversary-in-35mm"
+        },
+        {
+          "time": "7:40 PM",
+          "link": "https://www.angelikafilmcenter.com/villageeast/movies/details/the-prestige-20th-anniversary-in-35mm"
+        },
+        {
+          "time": "10:40 PM",
+          "link": "https://www.angelikafilmcenter.com/villageeast/movies/details/the-prestige-20th-anniversary-in-35mm"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 30",
+      "title": "Diary Of A Lover (1977)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/diary-of-a-lover/",
+      "showtimes": [
+        {
+          "time": "9:00 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62591"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 30",
+      "title": "His Mother\u2019S House / Mors Hus (1974)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/his-mothers-house/",
+      "showtimes": [
+        {
+          "time": "9:15 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62550"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 30",
       "title": "Sansho the Bailiff (1954)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/film/sansho-the-bailiff/",
@@ -4194,7 +4694,71 @@
       ]
     },
     {
-      "date": "Fri, Jan 30",
+      "date": "Sat, Jan 30",
+      "title": "Second Sight / Trollsyn (1994)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/second-sight-1994/",
+      "showtimes": [
+        {
+          "time": "4:30 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62577"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 30",
+      "title": "Still Life (2013)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/still-life-2013/",
+      "showtimes": [
+        {
+          "time": "3:45 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62584"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 30",
+      "title": "THE PRESTIGE: 20TH ANNIVERSARY in 35MM (2006)",
+      "theater": "Village East",
+      "letterboxdURL": "https://letterboxd.com/film/the-prestige/",
+      "showtimes": [
+        {
+          "time": "11:00 AM",
+          "link": "https://www.angelikafilmcenter.com/villageeast/movies/details/the-prestige-20th-anniversary-in-35mm"
+        },
+        {
+          "time": "1:50 PM",
+          "link": "https://www.angelikafilmcenter.com/villageeast/movies/details/the-prestige-20th-anniversary-in-35mm"
+        },
+        {
+          "time": "4:40 PM",
+          "link": "https://www.angelikafilmcenter.com/villageeast/movies/details/the-prestige-20th-anniversary-in-35mm"
+        },
+        {
+          "time": "7:40 PM",
+          "link": "https://www.angelikafilmcenter.com/villageeast/movies/details/the-prestige-20th-anniversary-in-35mm"
+        },
+        {
+          "time": "10:40 PM",
+          "link": "https://www.angelikafilmcenter.com/villageeast/movies/details/the-prestige-20th-anniversary-in-35mm"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 30",
+      "title": "Time Of Maturity / Reifezeit (1976)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/time-of-maturity/",
+      "showtimes": [
+        {
+          "time": "6:15 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62587"
+        }
+      ]
+    },
+    {
+      "date": "Sat, Jan 30",
       "title": "Wallace & Gromit: The Classic Shorts (1996)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/search/Wallace%20%26%20Gromit%3A%20The%20Classic%20Shorts+1996/",
@@ -4202,6 +4766,54 @@
         {
           "time": "12:00 PM",
           "link": "https://nitehawkcinema.com/prospectpark/purchase/25218081/"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 31",
+      "title": "Betrayal / L\u00f8perjenten (1981)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/betrayal/",
+      "showtimes": [
+        {
+          "time": "5:45 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62559"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 31",
+      "title": "Class Relations (1983)",
+      "theater": "Metrograph",
+      "letterboxdURL": "https://letterboxd.com/film/class-relations/",
+      "showtimes": [
+        {
+          "time": "11:00 AM",
+          "link": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31925"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 31",
+      "title": "Hans \u2013 A Young Man In Germany (1985)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/hans-a-young-man-in-germany/",
+      "showtimes": [
+        {
+          "time": "7:30 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62597"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 31",
+      "title": "Hotel St. Pauli (1988)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/hotel-st-pauli/",
+      "showtimes": [
+        {
+          "time": "3:00 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62571"
         }
       ]
     },
@@ -4218,7 +4830,7 @@
       ]
     },
     {
-      "date": "Sat, Jan 31",
+      "date": "Sun, Jan 31",
       "title": "Sansho the Bailiff (1954)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/film/sansho-the-bailiff/",
@@ -4230,7 +4842,7 @@
       ]
     },
     {
-      "date": "Sat, Jan 31",
+      "date": "Sun, Jan 31",
       "title": "Wallace & Gromit: The Classic Shorts (1996)",
       "theater": "Nitehawk PP",
       "letterboxdURL": "https://letterboxd.com/search/Wallace%20%26%20Gromit%3A%20The%20Classic%20Shorts+1996/",
@@ -4238,6 +4850,18 @@
         {
           "time": "12:00 PM",
           "link": "https://nitehawkcinema.com/prospectpark/purchase/25218088/"
+        }
+      ]
+    },
+    {
+      "date": "Sun, Jan 31",
+      "title": "X (2022)",
+      "theater": "Anthology",
+      "letterboxdURL": "https://letterboxd.com/film/x-2022/",
+      "showtimes": [
+        {
+          "time": "8:30 PM",
+          "link": "http://anthologyfilmarchives.org/film_screenings/calendar?view=list&month=01&year=2027#showing-62568"
         }
       ]
     },
@@ -4254,7 +4878,7 @@
       ]
     },
     {
-      "date": "Wed, Feb 11",
+      "date": "Thu, Feb 11",
       "title": "Swamp Thing (1982)",
       "theater": "Nitehawk WB",
       "letterboxdURL": "https://letterboxd.com/film/swamp-thing/",
@@ -4302,6 +4926,42 @@
       ]
     },
     {
+      "date": "Mon, Dec 27",
+      "title": "Ball Of Fire (1941)",
+      "theater": "Film Forum",
+      "letterboxdURL": "https://letterboxd.com/film/ball-of-fire/",
+      "showtimes": [
+        {
+          "time": "11:00 PM",
+          "link": "https://filmforum.org/film/ball-of-fire-ffjr-2026"
+        }
+      ]
+    },
+    {
+      "date": "Tue, Dec 28",
+      "title": "The Doll (1919)",
+      "theater": "Film Forum",
+      "letterboxdURL": "https://letterboxd.com/film/the-doll/",
+      "showtimes": [
+        {
+          "time": "6:30 PM",
+          "link": "https://filmforum.org/film/the-doll-silent-lubitsch"
+        }
+      ]
+    },
+    {
+      "date": "Fri, Dec 31",
+      "title": "So This Is Paris (1926)",
+      "theater": "Film Forum",
+      "letterboxdURL": "https://letterboxd.com/film/so-this-is-paris/",
+      "showtimes": [
+        {
+          "time": "6:30 PM",
+          "link": "https://filmforum.org/film/so-this-is-paris-silent-lubitsch"
+        }
+      ]
+    },
+    {
       "date": "Fri Jan 1",
       "title": "Black Christmas (1974)",
       "theater": "IFC",
@@ -4344,7 +5004,7 @@
       "letterboxdURL": "https://letterboxd.com/film/funny-games/",
       "showtimes": [
         {
-          "time": "11:50 PM",
+          "time": "11:59 PM",
           "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595748~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         }
       ]
@@ -4370,50 +5030,6 @@
         {
           "time": "11:55 PM",
           "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595750~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        }
-      ]
-    },
-    {
-      "date": "Tue Dec 29",
-      "title": "The Devils (1971)",
-      "theater": "IFC",
-      "letterboxdURL": "https://letterboxd.com/film/the-devils/",
-      "showtimes": [
-        {
-          "time": "2:10 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595056~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "time": "7:10 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595066~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "time": "9:45 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595070~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        }
-      ]
-    },
-    {
-      "date": "Wed Dec 30",
-      "title": "The Devils (1971)",
-      "theater": "IFC",
-      "letterboxdURL": "https://letterboxd.com/film/the-devils/",
-      "showtimes": [
-        {
-          "time": "9:45 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595093~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        }
-      ]
-    },
-    {
-      "date": "Thu Dec 31",
-      "title": "The Devils (1971)",
-      "theater": "IFC",
-      "letterboxdURL": "https://letterboxd.com/film/the-devils/",
-      "showtimes": [
-        {
-          "time": "9:15 PM",
-          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595111~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         }
       ]
     },
@@ -4444,7 +5060,7 @@
           "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595749~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
-          "time": "11:59 PM",
+          "time": "11:45 PM",
           "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595751~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         }
       ]
@@ -4458,6 +5074,54 @@
         {
           "time": "9:50 PM",
           "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595772~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        }
+      ]
+    },
+    {
+      "date": "Mon Jan 4",
+      "title": "The Devils (1971)",
+      "theater": "IFC",
+      "letterboxdURL": "https://letterboxd.com/film/the-devils/",
+      "showtimes": [
+        {
+          "time": "3:45 PM",
+          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=596161~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        }
+      ]
+    },
+    {
+      "date": "Tue Jan 5",
+      "title": "The Devils (1971)",
+      "theater": "IFC",
+      "letterboxdURL": "https://letterboxd.com/film/the-devils/",
+      "showtimes": [
+        {
+          "time": "7:25 PM",
+          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595804~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        }
+      ]
+    },
+    {
+      "date": "Wed Jan 6",
+      "title": "The Devils (1971)",
+      "theater": "IFC",
+      "letterboxdURL": "https://letterboxd.com/film/the-devils/",
+      "showtimes": [
+        {
+          "time": "9:50 PM",
+          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595824~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        }
+      ]
+    },
+    {
+      "date": "Thu Jan 7",
+      "title": "The Devils (1971)",
+      "theater": "IFC",
+      "letterboxdURL": "https://letterboxd.com/film/the-devils/",
+      "showtimes": [
+        {
+          "time": "9:50 PM",
+          "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595845~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         }
       ]
     },
@@ -4480,7 +5144,7 @@
       "letterboxdURL": "https://letterboxd.com/film/trouble-every-day/",
       "showtimes": [
         {
-          "time": "11:45 PM",
+          "time": "11:50 PM",
           "link": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595747~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         }
       ]
